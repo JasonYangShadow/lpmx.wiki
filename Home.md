@@ -8,14 +8,15 @@ Usage:
 Available Commands:
   destroy     destroy the registered container
   docker      docker command
+  expose      expose program inside container
   get         get settings from memcache server
   help        Help about any command
   init        init the lpmx itself
   list        list the containers in lpmx system
   resume      resume the registered container
-  rpc         exec command remotely
-  run         run container based on specific directory
   set         set environment variables for container
+  uninstall   uninstall lpmx completely
+  version     show the version of LPMX
 
 Flags:
   -h, --help   help for lpmx
@@ -23,7 +24,7 @@ Flags:
 Use "lpmx [command] --help" for more information about a command.
 ```
 
-### lpmx init command is used for initializing the basic system folder of lpmx, it stores information of containers and other maintaince information(Users should call this command before using lpmx)
+### 1. 'lpmx init' command is used for initializing the basic system folder of lpmx, it stores information of containers and other maintaince information(Users should call this command before using lpmx)
 ```
 init command is the basic command of lpmx, which is used for initializing lpmx system
 
@@ -31,10 +32,13 @@ Usage:
   lpmx init [flags]
 
 Flags:
-  -h, --help   help for init
+  -d, --dependency string   dependency tar ball(optional)
+  -h, --help                help for init
+  -r, --reset               initialize by force(optional)
 ```
+'lpmx init' supports offline initialization with dependency tar ball, i.e, 'lpmx init -d dependency.tar.gz', initializing lpmx in offline mode. 
 
-### lpmx docker command is our newly added command targeting support docker images on DockerHub, by using this command, users can search, download and create container based on docker images.
+### 2. 'lpmx docker' command is our newly added command targeting support docker images on DockerHub, by using this command, users can search, download, create and package container based on docker images.
 ```
 docker command is the advanced comand of lpmx, which is used for executing docker related commands
 
@@ -42,10 +46,14 @@ Usage:
   lpmx docker [command]
 
 Available Commands:
+  add         add the local docker image to system
+  commit      commit docker container
   create      initialize the local docker images
   delete      delete the local docker images
   download    download the docker images from docker hub
   list        list local docker images
+  package     package the docker images from docker hub for offline usage
+  reset       reset local docker base layers
   search      search the docker images from docker hub
 
 Flags:
@@ -53,6 +61,17 @@ Flags:
 
 Use "lpmx docker [command] --help" for more information about a command.
 ```
+### Introduction of lpmx docker sub-command
+- 'lpmx docker add' -> add local image packaged viaucommand  'lpmx docker package'to  lpmx 
+- 'lpmx docker commit' -> commit container to image (similar to 'docker commit')
+- 'lpmx docker create' -> create contaienr based on downloaded docker images from dockerhub
+- 'lpmx docker delete' -> delete local docker images
+- 'lpmx docker download' -> download docker images from docker hub
+- 'lpmx docker list' -> list all downloaded docker images
+- 'lpmx docker package' -> package local images to tar balls
+- 'lpmx docker reset' -> reset downloaded images(re-extraction)
+- 'lpmx docker search' -> search images on docker hub
+
 #### Examples for docker sub-command:
 > (command) lpmx docker search ubuntu  
 > (result)  
@@ -84,7 +103,7 @@ Use "lpmx docker [command] --help" for more information about a command.
 
 **NOTE**: users can always resume exited container by 'lpmx resume' command. For the id of container, users can always use 'lpmx list' command to show info of all registered containers.  
 
-### lpmx list command is used for listing the information of all the registered containers, including containerid, container rpc port(NA for no rpc port)
+### 3. 'lpmx list' command is used for listing the information of all the registered containers, including containerid, container rpc port(NA for no rpc port)
 ```
 list command is the basic command of lpmx, which is used for listing all the containers registered
 
@@ -95,113 +114,18 @@ Flags:
   -h, --help   help for list
 ```
 
-### lpmx resume command is used for resuming stopped container, you need to use this command with containerid argument
+### 4. 'lpmx resume' command is used for resuming stopped container, you need to use this command with container id argument
 ```
+resume command is the basic command of lpmx, which is used for resuming the registered container via id
+
 Usage:
   lpmx resume [flags]
 
 Flags:
   -h, --help   help for resume
-
-Example:
-  ./lpmx resume containerid
 ```
 
-### lpmx run command is used for creating and running conatiner, you need to define the configuration file and target source folder 
-```
-run command is the basic command of lpmx, which is used for initializing, creating and running container based on specific directory                                                                                            
-
-Usage:
-  lpmx run [flags]
-
-Flags:
-  -c, --config string   required
-  -h, --help            help for run
-  -p, --passive         optional
-  -s, --source string   required
-
-Example:
-  ./lpmx run -c xxx.yml -s /path -> running container in interaction mode(via terminal)
-  ./lpmx run -c xxx.yml -s /path -p -> running container in paasive mode (via rpc)
-```
-
-### lpmx rpc command is used for executing commands remotely. Attention that this command should be executed under passive mode.
-```
-rpc command is the advanced comand of lpmx, which is used for executing command remotely through rpc
-
-Usage:
-  lpmx rpc [command]
-
-Available Commands:
-  exec        exec command remotely
-  kill        kill the commands executed remotely via pid
-  query       query the information of commands executed remotely
-
-Flags:
-  -h, --help   help for rpc
-
-Use "lpmx rpc [command] --help" for more information about a command.
-
-Example:
-  Firstly make sure that your container should be ran under passive mode, i.e, container is started with -p flag.
-
-
-  rpc exec sub-command is the advanced comand of lpmx, which is used for executing command remotely through rpc
-  Usage:
-    lpmx rpc exec [flags]
-
-  Flags:
-    -h, --help             help for exec
-    -i, --ip string        required
-    -p, --port string      required
-    -t, --timeout string   optional
-
-  ./lpmx rpc exec -i ipaddress(localhost) -p rpc port(you can get it througth './lpmx list' command) -t timeout for command 
-
-
-  rpc query sub-command is the advanced comand of lpmx, which is used for querying the information of commands executed remotely through rpc                                                   Usage:
-    lpmx rpc query [flags]
-
-  Flags:
-   -h, --help          help for query
-   -i, --ip string     required
-   -p, --port string   required
-
- ./lpmx rpc query -i ipadress -p rpc port
-
-  rpc delete sub-command is the advanced comand of lpmx, which is used for killing the commands executed remotely through rpc via pid                                                          Usage:
-    lpmx rpc kill [flags]
-
-  Flags:
-    -h, --help          help for kill
-    -i, --ip string     required
-    -d, --pid string    required
-    -p, --port string   required
-  ./lpmx rpc kill -i ipadress -p rpc port -d pid(you can get it through '.lpmx rpc query -i ipaddress -p rpc port')
-```
-
-### lpmx set command is used for setting environment variables for containers dynamically
-```
-set command is an additional comand of lpmx, which is used for setting environment variables of running containers                                                                                                              
-Usage:
-  lpmx set [flags]
-
-Flags:
-  -h, --help           help for set
-  -i, --id string      required(container id, you can get the id by command 'lpmx list')
-  -n, --name string    required(put 'user' for operation change_user)
-  -t, --type string    required('add_needed', 'remove_needed', 'add_rpath', 'remove_rpath', 'change_user', 'add_privilege', 'remove_privilege')                                                                                 
-  -v, --value string   value (optional for removing privilege operation)
-
-  Example:
-    ./lpmx set -i containerid -t setting type -n target program -v value(multiple values are joined with ';')
-    
-  Exception:
-   for setting users, i.e, normal user or root user inside container, firslty you need to stop container and then execute 'lpmx set' command
-   ./lpmx set -i conatainerid -t change_user -n user -v defalut/root
-``` 
-
-### lpmx destroy command is used for destroying container, i.e deleting configuration files
+### 5. 'lpmx destroy' command is used for destroying container, i.e deleting configuration files
 ```
 destroy command is the basic command of lpmx, which is used for destroying the registered container via id
 
@@ -215,49 +139,73 @@ Example:
   ./lpmx destroy containerid
 ```
 
+### 6. 'lpmx expose' command is used for exposing applications inside containers to host, i.e, users can directly call apps inside containers from host OS. 
+```
+expose command is the advanced command of lpmx, which is used for exposing binaries inside containers to host
+
+Usage:
+  lpmx expose [flags]
+
+Flags:
+  -h, --help          help for expose
+  -i, --id string     required
+  -n, --name string   required
+```
+
+### 7. 'lpmx get' command is used for getting app settings from memcache server, values are set by using 'lpmx set' command.
+```
+get command is the basic command of lpmx, which is used for getting settings from cache server
+
+Usage:
+  lpmx get [flags]
+
+Flags:
+  -h, --help          help for get
+  -i, --id string     required
+  -n, --name string   required
+```
+
+### 8. 'lpmx set' command is used for setting environment variables for containers dynamically
+```
+set command is an advanced comand of lpmx, which is used for setting environment variables of running containers, you should clearly know what you want before using this command, it will reduce the performance heavily
+
+Usage:
+  lpmx set [flags]
+
+Flags:
+  -h, --help           help for set
+  -i, --id string      required(container id, you can get the id by command 'lpmx list')
+  -n, --name string    required(should be the name of libc 'system calls wrapper')
+  -t, --type string    required('add_map','remove_map')
+  -v, --value string   required(value(file1:replace_file1;file2:repalce_file2;))
+``` 
+
+### 9. Compile fakechroot and its dependencies from scratch
+Precompiled fakechroot libraries are listed in this [repository](https://github.com/JasonYangShadow/LPMXSettingRepository) for different distros. However, not all distros are listed here, if you need to compile all dependencies for lpmx for your distro. Please refer this bash [script](https://github.com/JasonYangShadow/fakechroot/tree/master/shellbuild). 
+
+Some common dependencies are required such as 
+- git
+- wget
+- autoconf(>2.64)
+- automake
+- make
+- gcc
+- g++
+- cmake
+- libtool
+- fakeroot
+- libssl-dev
+- memcached
+
+for the case that libmemcached-dev and msgpack-c are not available on host, one may have to compile these two libraries manually. 
+
+Package all dependencies into tar ball and initialize lpmx with it.
+
 ### About YAML configuration file
 ```
 lpmx receive yml configuration file while creating containers
 
 some configurations can be put in as your requirements:
 
-1. add_needed -> used for patching binaries elf header with needed libraries
-
-Format:
-xxx.yml
-
-add_needed:
-  - program A
-    - needed A
-    - needed B
-    - ...
-
-2. add_rpath -> used for patching binaries elf header with rpaths 
-
-Format:
-xxx.yml
-
-add_rpath:
-  - prgram A 
-    - rpath A
-    - rpath B
-    - ...
-  - Folder A
-    - rpath A
-    - rpath B
-    - ...
-
-3. default_user -> used for changing default user inside container
-
-Format:
-xxx.yml
-
-default_user: root
-
-4. allow_list -> used for setting privilges during intializing stage
-
-Format: xxx.yml allow_list:
-  - program A : privilege_allow_folder
-  - program B : privilege_allow_folder
-```
 **NOTE** users may not need to modify configuration files themselves in principle unless they clearly know what they want. Most items in configuration file are set and configurated by LPMX itself, any new value will overrite default one. Therefore, if any errors occur after modification, please empty configuration file and recreate containers.
+```
