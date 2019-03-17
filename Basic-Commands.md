@@ -1,4 +1,4 @@
-# All Commands
+# All Commandskkk
 ```
 lpmx rootless container
 
@@ -23,6 +23,16 @@ Flags:
 
 Use "lpmx [command] --help" for more information about a command.
 ```
+
+### Common Steps for Beginners
+1. Download lpmx from [lpmx release page](https://github.com/JasonYangShadow/lpmx/releases), currently only Linux platform is supported.
+2. chmod a+x lpmx && ./lpmx init, lpmx will automatically download its dependencies and initialize itself.  
+> For offline initialization, please download dependency from [github](https://github.com/JasonYangShadow/LPMXSettingRepository))
+3. 'lpmx docker search ubuntu' to search available images on docker hub, here for example ubuntu image.
+4. 'lpmx docker download ubuntu:14.04' to download image from docker hub, remember to use image:tag.  
+> For offline users, please use 'lpmx docker commit container_id' to commit container to image, which is similar to command 'docker commit', for migration or images transmission among different machinese, use 'lpmx docker package image_name' to generate tar ball. Copy this tar ball to new machine, then use 'lpmx docker add tar_ball' to your new lpmx system.
+5. 'lpmx docker create ubuntu:14.04' to create container based on the already downloaded image.  
+And now you should be inside container.
 
 ### 1. 'lpmx init' command is used for initializing the basic system folder of lpmx, it stores information of containers and other maintaince information(Users should call this command before using lpmx)
 ```
@@ -141,7 +151,8 @@ Example:
 
 ### 6. 'lpmx expose' command is used for exposing applications inside containers to host, i.e, users can directly call apps inside containers from host OS. 
 ```
-expose command is the advanced command of lpmx, which is used for exposing binaries inside containers to host
+! To run this command, you should stop current running container.
+expose command is the advanced command of lpmx, which is used for exposing binaries inside containers to host, id is the container id containing the exposed program, name is the full path name of the program.
 
 Usage:
   lpmx expose [flags]
