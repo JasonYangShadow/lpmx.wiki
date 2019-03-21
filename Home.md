@@ -192,25 +192,48 @@ Flags:
 ``` 
 
 ### 9. Compile fakechroot and its dependencies from scratch
-Precompiled fakechroot libraries are listed in this [repository](https://github.com/JasonYangShadow/LPMXSettingRepository) for different distros. However, not all distros are listed here, if you need to compile all dependencies for lpmx for your distro. Please refer this bash [script](https://github.com/JasonYangShadow/fakechroot/tree/master/shellbuild). 
+We add many features to the original fakechroot, including fake union file system implementation, dynamically privileges management and more. 
 
-Some common dependencies are required such as 
-- git
-- wget
-- autoconf(>2.64)
-- automake
-- make
-- gcc
-- g++
-- cmake
-- libtool
-- fakeroot
-- libssl-dev
-- memcached
+Precompiled fakechroot libraries are listed in this [repository](https://github.com/JasonYangShadow/LPMXSettingRepository). However, we only provide the most compatible version compiled with an older glibc. If you need to compile all dependencies for lpmx for your distro or with specific glibc version. 
 
-for the case that libmemcached-dev and msgpack-c are not available on host, one may have to compile these two libraries manually. 
+Following dependencies should be satisfied:
+1. git
+2. autoconf(some old distros will fail to compile source code because of older autoconf(should be >2.64), in this case, please download newer autoconf source code [HERE](https://ftp.gnu.org/gnu/autoconf/) and compile it locally)
+3. automake
+4. make
+5. gcc
+6. g++
+7. libmemcached-dev(also may need to download source code [HERE](https://launchpad.net/libmemcached/+download) to compile locally)
+8. cmake
+9. libtool
+10. msgpack-c
+11. fakeroot
+12. memcached (for memcached binary program)
+13. libssl-dev (for some Linux distros, e.g debian based)
 
-Package all dependencies into tar ball and initialize lpmx with it.
+If you could directly install msgpack-c via your package manager, it will be good and you don't need cmake. For example, for arch linux, one could directly install msgpack-c package from AUR by executing 'yaourt -S msgpack-c'. For other distros, such as ubuntu, you may need to compile msgpack-c from source by following the steps:
+
+```
+git clone https://github.com/msgpack/msgpack-c.git
+cd msgpack-c
+cmake .
+make
+sudo make install
+```
+
+After these steps, you could start compiling fakechroot.
+
+```
+git clone https://github.com/JasonYangShadow/fakechroot
+cd fakechroot
+./autogen.sh
+./configure
+make
+```
+
+Please refer this bash [script](https://github.com/JasonYangShadow/fakechroot/tree/master/shellbuild) for packaging dependencies into one tar ball(.tar.gz).  
+
+**Dependencies required by LPMX are libfakechroot, libfakeroot, faked-sys, libevent, libmemcached, libsasl2, memcached**
 
 ### About YAML configuration file
 ```
