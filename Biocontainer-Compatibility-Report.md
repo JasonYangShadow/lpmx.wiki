@@ -1,6 +1,6 @@
-We tested containers compatibility available on [https://hub.docker.com/u/biocontainers](https://hub.docker.com/u/biocontainers)
+We tested containers compatibility available on [https://hub.docker.com/u/biocontainers](https://hub.docker.com/u/biocontainers) As LPMX itself is targeting at the enhancement of bioinformatics research.
 
-
+We use this tool (https://github.com/JasonYangShadow/dockerhub_manage) to retrieve all images and associated tags info from DockerHub. Then test all containers manually.
 
 | Container Name | Result | Notice |
 | :------------: | :----: | :----: |
