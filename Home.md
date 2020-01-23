@@ -1,4 +1,7 @@
+[HOME](https://github.com/JasonYangShadow/lpmx/wiki)  |  [Biocontainer Compatibility Report](https://github.com/JasonYangShadow/lpmx/wiki/Biocontainer-Compatibility-Report)  |  Installation Benchmark
+
 # All Commands
+
 ```
 lpmx rootless container
 
