@@ -4,6 +4,10 @@ We tested containers compatibility available on [https://hub.docker.com/u/biocon
 
 We use this tool (https://github.com/JasonYangShadow/dockerhub_manage) to retrieve all images and associated tags info from DockerHub. Then test all containers manually.
 
+Test OS Info
+
+![image-20200123151011541](figures/os.png)
+
 | Container Name | Result | Notice |
 | :------------: | :----: | :----: |
 |biocontainers/samtools:v1.9-4-deb_cv1 | 🆗 |        |
