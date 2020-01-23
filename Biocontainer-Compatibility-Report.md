@@ -4,9 +4,11 @@ We tested containers compatibility available on [https://hub.docker.com/u/biocon
 
 We use this tool (https://github.com/JasonYangShadow/dockerhub_manage) to retrieve all images and associated tags info from DockerHub. Then test all containers manually.
 
-Test OS Info
+Host OS Info
 
 ![image-20200123151011541](figures/os.png)
+
+LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/releases/tag/v1.3
 
 | Container Name | Result | Notice |
 | :------------: | :----: | :----: |
