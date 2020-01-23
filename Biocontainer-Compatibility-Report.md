@@ -9,3 +9,4 @@ We use this tool (https://github.com/JasonYangShadow/dockerhub_manage) to retrie
 |biocontainers/samtools:v1.9-4-deb_cv1 | 🆗 |        |
 |biocontainers/fastqc:v0.11.8dfsg-2-deb_cv1  | 🆗 |        |
 |biocontainers/comet:v2016011_cv5  | ⭕😭 | Statically Linked |
+| biocontainers/picard-tools:v2.18.25dfsg-2-deb_cv1| 🆗	|		|
