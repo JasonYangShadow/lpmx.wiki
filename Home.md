@@ -26,15 +26,24 @@ Use "lpmx [command] --help" for more information about a command.
 
 ### Common Steps for Beginners
 1. Download lpmx from [lpmx release page](https://github.com/JasonYangShadow/lpmx/releases), currently only Linux platform is supported.
-2. chmod a+x lpmx && ./lpmx init, lpmx will automatically download its dependencies and initialize itself.  
-> For offline initialization, please download dependency from [github](https://github.com/JasonYangShadow/LPMXSettingRepository))
-3. 'lpmx docker search ubuntu' to search available images on docker hub, here for example ubuntu image.
-4. 'lpmx docker download ubuntu:14.04' to download image from docker hub, remember to use image:tag.  
-> For offline users, please use 'lpmx docker commit container_id' to commit container to image, which is similar to command 'docker commit', for migration or images transmission among different machinese, use 'lpmx docker package image_name' to generate tar ball. Copy this tar ball to new machine, then use 'lpmx docker add tar_ball' to your new lpmx system.
-5. 'lpmx docker create ubuntu:14.04' to create container based on the already downloaded image.  
-And now you should be inside container.
 
-### 1. 'lpmx init' command is used for initializing the basic system folder of lpmx, it stores information of containers and other maintaince information(Users should call this command before using lpmx)
+2. chmod a+x lpmx && ./lpmx init
+
+   lpmx will automatically download its dependencies and initialize itself.  
+> For offline initialization, please download dependency from [github](https://github.com/JasonYangShadow/LPMXSettingRepository))
+>
+> The command for offline initialization is:
+>
+> "./lpmx init -d dependency_package_path"
+3. 'lpmx docker search ubuntu' to search available images on docker hub, here using ubuntu as an example.
+4. 'lpmx docker download ubuntu:14.04' to download image from docker hub, remember to use "image:tag".  
+> For offline users, please use 'lpmx docker commit container_id' to commit container to image, which is similar to command 'docker commit', for migration or images transmission among different machinese, use 'lpmx docker package image_name' to generate tar ball. Copy this tar ball to new machine, then use 'lpmx docker add tar_ball' to your new lpmx system.
+
+5. 'lpmx docker create ubuntu:14.04' to create container based on the already downloaded image.  
+   And now you should be inside container.
+
+### 1. 'lpmx init' command is used for initializing the basic system folder of lpmx, it stores information of containers and other information(Users should call this command before using lpmx)
+
 ```
 init command is the basic command of lpmx, which is used for initializing lpmx system
 
@@ -46,7 +55,7 @@ Flags:
   -h, --help                help for init
   -r, --reset               initialize by force(optional)
 ```
-'lpmx init' supports offline initialization with dependency tar ball, i.e, 'lpmx init -d dependency.tar.gz', initializing lpmx in offline mode. 
+* 'lpmx init' supports offline initialization with dependency tar ball, i.e, 'lpmx init -d dependency.tar.gz', initializing lpmx in offline mode. 
 
 ### 2. 'lpmx docker' command is our newly added command targeting support docker images on DockerHub, by using this command, users can search, download, create and package container based on docker images.
 ```
@@ -111,7 +120,7 @@ Use "lpmx docker [command] --help" for more information about a command.
 > (result) INFO[0000] DONE  
 > (Note) docker image is removed locally  
 
-**NOTE**: users can always resume exited container by 'lpmx resume' command. For the id of container, users can always use 'lpmx list' command to show info of all registered containers.  
+**NOTE**: Users can always resume exited container by 'lpmx resume' command. For the id of container, users can always use 'lpmx list' command to show info of all registered containers.  
 
 ### 3. 'lpmx list' command is used for listing the information of all the registered containers, including containerid, container rpc port(NA for no rpc port)
 ```
@@ -189,7 +198,7 @@ Flags:
   -n, --name string    required(should be the name of libc 'system calls wrapper')
   -t, --type string    required('add_map','remove_map')
   -v, --value string   required(value(file1:replace_file1;file2:repalce_file2;))
-``` 
+```
 
 ### 9. Compile fakechroot and its dependencies from scratch
 We add many features to the original fakechroot, including fake union file system implementation, dynamically privileges management and more. 
