@@ -1,1 +1,7 @@
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwiD6rim6pjnAhVZfd4KHWRIAE0QjRx6BAgBEAQ&url=https%3A%2F%2Finfluencermarketinghub.com%2Fhow-to-create-instagram-stories-gifs%2F&psig=AOvVaw1arhcX_Lj3XSdoOUi8Y6Nj&ust=1579838255757388)
+A basic usage demo of LPMX
+
+[![LPMX DEMO](http://img.youtube.com/vi/_1XOLa1cKX4/0.jpg)](http://www.youtube.com/watch?v=_1XOLa1cKX4 "LPMX simple demo")
+
+
+
+If you want to know more stories behind LPMX ? Please check my personal website [https://jasonyangshadow.win](https://jasonyangshadow.win)
