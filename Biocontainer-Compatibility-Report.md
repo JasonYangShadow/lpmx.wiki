@@ -24,7 +24,7 @@ LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/release
 | biocontainers/comet:v2016011_cv5 | ⭕😭 | statically linked |
 | biocontainers/bwa:v0.7.17-3-deb_cv1 | 🆗 | |
 | biocontainers/abacas:v1.3.1-5-deb_cv1 | 🆗 | |
-| biocontainers/transcriptclean:v2.0.2_cv1 | ⭕😭 | need further test/partially working |
+| biocontainers/transcriptclean:v2.0.2_cv1 | 🆗 |  |
 | biocontainers/freecontact:v1.1-4-deb-py2_cv1 | 🆗 | |
 | biocontainers/picard:v1.139_cv3 | ⭕😭 | need further test/partially working |
 | biocontainers/talon:v4.4_cv3 | ⭕😭 | need further test/partially working |
@@ -725,7 +725,7 @@ LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/release
 | biocontainers/proteinprophet:v201510131012_cv4 | ⭕😭 | need further test/partially working |
 | biocontainers/fastxtools:v0.0.14_cv2 | ⭕😭 | need further test/partially working |
 | biocontainers/guidance2:v2.02_cv1 | ⭕😭 | need further test/partially working |
-| biocontainers/control-freec:v11.5_cv1 | ⭕😭 | need further test/partially working |
+| biocontainers/control-freec:v11.5_cv1 | ⚠️ | conda list failed/python2 related problem |
 | biocontainers/anchore-cli:latest | ⭕😭 | need further test/partially working |
 | biocontainers/test-ci:v0.0.2_cv3 | ⭕😭 | need further test/partially working |
 | biocontainers/peptideshaker:v1.10.3_cv3 | ⭕😭 | need further test/partially working |
