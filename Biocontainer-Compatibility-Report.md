@@ -2,7 +2,7 @@
 
 We tested containers compatibility available on [https://hub.docker.com/u/biocontainers](https://hub.docker.com/u/biocontainers) As LPMX itself is targeting at the enhancement of bioinformatics research.
 
-We use this tool (https://github.com/JasonYangShadow/dockerhub_manage) to retrieve all images and associated tags info from DockerHub. Then test all containers manually.
+We use this tool (https://github.com/JasonYangShadow/show_image_tag) to retrieve all images and associated tags info from DockerHub. Then use this tool (https://github.com/JasonYangShadow/show_image_history) to test automatically. Basically, packages installed from buster-backports should work properly by default. Other cases need further test and may be partially working inside LPMX.
 
 Host OS Info
 
