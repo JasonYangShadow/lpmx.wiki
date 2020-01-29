@@ -21,7 +21,7 @@ LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/release
 | biocontainers/bedtools:v2.27.1dfsg-4-deb_cv1 | 🆗 | |
 | biocontainers/samtools:v1.9-4-deb_cv1 | 🆗 | |
 | biocontainers/picard-tools:v2.18.25dfsg-2-deb_cv1 | 🆗 | |
-| biocontainers/comet:v2016011_cv5 | ⭕😭 | statically linked |
+| biocontainers/comet:v2016011_cv5 | ⛔ | statically linked |
 | biocontainers/bwa:v0.7.17-3-deb_cv1 | 🆗 | |
 | biocontainers/abacas:v1.3.1-5-deb_cv1 | 🆗 | |
 | biocontainers/transcriptclean:v2.0.2_cv1 | 🆗 |  |
