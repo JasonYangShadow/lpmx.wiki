@@ -725,7 +725,7 @@ LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/release
 | biocontainers/proteinprophet:v201510131012_cv4 | ⭕😭 | need further test/partially working |
 | biocontainers/fastxtools:v0.0.14_cv2 | ⭕😭 | need further test/partially working |
 | biocontainers/guidance2:v2.02_cv1 | ⭕😭 | need further test/partially working |
-| biocontainers/control-freec:v11.5_cv1 | ⚠️ | conda list failed/python2 related problem |
+| biocontainers/control-freec:v11.5_cv1 | 🚨 | conda list failed/python2 related problem |
 | biocontainers/anchore-cli:latest | ⭕😭 | need further test/partially working |
 | biocontainers/test-ci:v0.0.2_cv3 | ⭕😭 | need further test/partially working |
 | biocontainers/peptideshaker:v1.10.3_cv3 | ⭕😭 | need further test/partially working |
