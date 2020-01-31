@@ -843,152 +843,152 @@ LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/release
 | biocontainers/diffexpir:v0.0.1_cv5 | ⛔ | need further test/partially working |
 | biocontainers/integron-finder:v1.5.1_cv2 | ⛔ | need further test/partially working |
 | biocontainers/bior_annotate:v2.1.1_cv2 | ⛔ | need further test/partially working |
-| biocontainers/python-bz2file:v0.98-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/visionegg:v1.2.1-2-deb-py2_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-kineticstools:v0.6.120161222-1-deb_cv1 | ⛔ | need further test/partially working |
+| biocontainers/python-bz2file:v0.98-1-deb_cv1 | 🆗 | |
+| biocontainers/visionegg:v1.2.1-2-deb-py2_cv1 | 🆗 | |
+| biocontainers/python-kineticstools:v0.6.120161222-1-deb_cv1 | 🆗 | |
 | biocontainers/nmrml2isa:phenomenal-v0.3.0_cv0.2.12 | ⛔ | need further test/partially working |
-| biocontainers/python-matplotlib-venn:v0.11.5-1-deb_cv1 | ⛔ | need further test/partially working |
+| biocontainers/python-matplotlib-venn:v0.11.5-1-deb_cv1 | 🆗 | |
 | biocontainers/isaslicer:phenomenal-v0.9.5_cv0.1.0.1 | ⛔ | need further test/partially working |
-| biocontainers/python-cutadapt:v1.12-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/epigrass:v2.4.7-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-pbconsensuscore:v1.0.2-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-odil:v0.7.3-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-avro:v1.8.1dfsg-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-biopython-sql:v1.68dfsg-3-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-dna-jellyfish:v2.2.6-1b1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-xopen:v0.1.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/falcon:v1.8.6-1.1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-vtk-dicom:v0.7.10-1b2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-fast5:v0.5.8-1b2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-fastcluster:v1.1.22-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-pbalign:v0.3.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-skbio:v0.5.1-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-pbcore:v1.2.11dfsg-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-biopython-sql:v1.68dfsg-3-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-gdcm:v2.6.6-3-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/pwiz-i-agree-to-the-vendor-licenses:phenomenal-v3.0.18205_cv1.3.58 | ⛔ | need further test/partially working |
-| biocontainers/smrtanalysis:v020161126-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-bz2file:v0.98-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-rbgl:v1.50.0dfsg1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-pbconsensuscore:v1.0.2-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/mothur-mpi:v1.38.1.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-fastcluster:v1.1.22-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-pbsuite-utils:v15.8.24dfsg-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-csb:v1.2.3dfsg-3-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/skbio:v0.5.1-2-deb-py3_cv1 | ⛔ | need further test/partially working |
-| biocontainers/hyphygui:v2.2.7dfsg-1b2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/toppas:v1.11.1-3_cv3 | ⛔ | need further test/partially working |
-| biocontainers/python3-typed-ast:v0.6.3-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-pbgenomicconsensus:v2.1.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-affyio:v1.44.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-bsgenome:v1.42.0-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/fis-gtm-6.3-000a:v6.3-000A-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/ebi-webservice:v1.0.0_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-rtracklayer:v1.34.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/tamenmr:phenomenal-v1.0_cv0.5.10 | ⛔ | need further test/partially working |
-| biocontainers/batchcorrection:phenomenal-vphenomenal_2017.12.14_cv0.3.3 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-hilbertvis:v1.32.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-rsamtools:v1.26.1-2b1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-fast5:v0.5.8-1b2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-mne:v0.13.1dfsg-3-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-csb:v1.2.3dfsg-3-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-rdflib-jsonld:v0.4.0-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-hl7:v0.3.4-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-qcli:v0.1.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-vtkgdcm:v2.6.6-3-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/melting-gui:v4.3.1dfsg-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-xopen:v0.1.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/dna-jellyfish:v2.2.6-1b1-deb-py3_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-edger:v3.14.0dfsg-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-matplotlib-venn:v0.11.5-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-cummerbund:v2.16.0-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-pbbanana:v15.8.24dfsg-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-qvalue:v2.6.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/r-other-mott-happy.hbrem:v2.4-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-pbcommand:v0.5.3-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-sqlsoup:v0.9.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/mindthegap:v2.0.1_cv1 | ⛔ | need further test/partially working |
-| biocontainers/pwiz:phenomenal-v3.0.18205_cv1.2.54 | ⛔ | need further test/partially working |
-| biocontainers/python3-cutadapt:v1.12-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/otf-symbols-circos:v0.69.4dfsg-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-snpstats:v1.24.0dfsg-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-sqlsoup:v0.9.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-tifffile:v20151006-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-affy:v1.52.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-avro:v1.8.1dfsg-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-multipletau:v0.1.7ds-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/smrtanalysis-dev:v020161126-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-xvector:v0.14.0-1b1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-s4vectors:v0.12.1-2b1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-rdflib-jsonld:v0.4.0-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/filo:v1.1.0-3b1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/openmolar:v1.0.15-gd81f9e5-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-multipletau:v0.1.7ds-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-dnacopy:v1.48.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/peptimapper:v2.0.0_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-hl7:v0.3.4-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-gviz:v1.18.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-pysam-tests:v0.10.0ds-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-pyfaidx:v0.4.8.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-openslide:v1.1.1-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-biom-format:v2.1.5dfsg-7-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-ruffus:v2.6.3dfsg-4-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-pysam:v0.10.0ds-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-schema-salad:v2.2.20170111180227-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-pysam:v0.10.0ds-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-cogent:v1.9-9-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-graph:v1.52.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-pyvcf:v0.6.8-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/biomaj:v1.2.3-11-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-variantannotation:v1.20.2-1b1-deb_cv1 | ⛔ | need further test/partially working |
+| biocontainers/python-cutadapt:v1.12-2-deb_cv1 | 🆗 | |
+| biocontainers/epigrass:v2.4.7-1-deb_cv1 | 🆗 | |
+| biocontainers/python-pbconsensuscore:v1.0.2-2-deb_cv1 | 🆗 | |
+| biocontainers/python-odil:v0.7.3-1-deb_cv1 | 🆗 | |
+| biocontainers/python-avro:v1.8.1dfsg-1-deb_cv1 | 🆗 | |
+| biocontainers/python-biopython-sql:v1.68dfsg-3-deb_cv1 | 🆗 | |
+| biocontainers/python3-dna-jellyfish:v2.2.6-1b1-deb_cv1 | 🆗 | |
+| biocontainers/python3-xopen:v0.1.1-1-deb_cv1 | 🆗 | |
+| biocontainers/falcon:v1.8.6-1.1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/python-vtk-dicom:v0.7.10-1b2-deb_cv1 | 🆗 | |
+| biocontainers/python-fast5:v0.5.8-1b2-deb_cv1 | 🆗 | |
+| biocontainers/python-fastcluster:v1.1.22-1-deb_cv1 | 🆗 | |
+| biocontainers/python-pbalign:v0.3.0-1-deb_cv1 | 🆗 | |
+| biocontainers/python3-skbio:v0.5.1-2-deb_cv1 | 🆗 | |
+| biocontainers/python-pbcore:v1.2.11dfsg-1-deb_cv1 | 🆗 | |
+| biocontainers/python3-biopython-sql:v1.68dfsg-3-deb_cv1 | 🆗 | |
+| biocontainers/python-gdcm:v2.6.6-3-deb_cv1 | 🆗 | |
+| biocontainers/pwiz-i-agree-to-the-vendor-licenses:phenomenal-v3.0.18205_cv1.3.58 | ⛔ | wintricks could not run |
+| biocontainers/smrtanalysis:v020161126-deb_cv1 | ⛔ | fails in start |
+| biocontainers/python3-bz2file:v0.98-1-deb_cv1 | 🆗 | |
+| biocontainers/bioconductor-rbgl:v1.50.0dfsg1-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/python3-pbconsensuscore:v1.0.2-2-deb_cv1 | 🆗 | |
+| biocontainers/mothur-mpi:v1.38.1.1-1-deb_cv1 | 🆗 | |
+| biocontainers/python3-fastcluster:v1.1.22-1-deb_cv1 | 🆗 | |
+| biocontainers/python-pbsuite-utils:v15.8.24dfsg-2-deb_cv1 | 🆗 | |
+| biocontainers/python-csb:v1.2.3dfsg-3-deb_cv1 | 🆗 | |
+| biocontainers/skbio:v0.5.1-2-deb-py3_cv1 | 🆗 | |
+| biocontainers/hyphygui:v2.2.7dfsg-1b2-deb_cv1 | 🆗 | |
+| biocontainers/toppas:v1.11.1-3_cv3 | ⛔ | fails in start |
+| biocontainers/python3-typed-ast:v0.6.3-1-deb_cv1 | 🆗 | |
+| biocontainers/python-pbgenomicconsensus:v2.1.0-1-deb_cv1 | 🆗 | |
+| biocontainers/bioconductor-affyio:v1.44.0-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/bioconductor-bsgenome:v1.42.0-2-deb_cv1 | ⛔ | fails in start |
+| biocontainers/fis-gtm-6.3-000a:v6.3-000A-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/ebi-webservice:v1.0.0_cv1 | ⛔ | distro not supported |
+| biocontainers/bioconductor-rtracklayer:v1.34.1-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/tamenmr:phenomenal-v1.0_cv0.5.10 | ⛔ | partially working? |
+| biocontainers/batchcorrection:phenomenal-vphenomenal_2017.12.14_cv0.3.3 | ⛔ | R needs FAKECHROOT_USE_SYS_LIB to start/some packages could not be found |
+| biocontainers/bioconductor-hilbertvis:v1.32.0-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/bioconductor-rsamtools:v1.26.1-2b1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/python3-fast5:v0.5.8-1b2-deb_cv1 | 🆗 | |
+| biocontainers/python-mne:v0.13.1dfsg-3-deb_cv1 | 🆗 | |
+| biocontainers/python3-csb:v1.2.3dfsg-3-deb_cv1 | 🆗 | |
+| biocontainers/python3-rdflib-jsonld:v0.4.0-2-deb_cv1 | 🆗 | |
+| biocontainers/python3-hl7:v0.3.4-1-deb_cv1 | 🆗 | |
+| biocontainers/python-qcli:v0.1.1-1-deb_cv1 | 🆗 | |
+| biocontainers/python-vtkgdcm:v2.6.6-3-deb_cv1 | 🆗 | |
+| biocontainers/melting-gui:v4.3.1dfsg-2-deb_cv1 | 🆗 | |
+| biocontainers/python-xopen:v0.1.1-1-deb_cv1 | 🆗 | |
+| biocontainers/dna-jellyfish:v2.2.6-1b1-deb-py3_cv1 | 🆗 | |
+| biocontainers/bioconductor-edger:v3.14.0dfsg-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/python3-matplotlib-venn:v0.11.5-1-deb_cv1 | 🆗 | |
+| biocontainers/bioconductor-cummerbund:v2.16.0-2-deb_cv1 | ⛔ | fails in start |
+| biocontainers/python-pbbanana:v15.8.24dfsg-2-deb_cv1 | 🆗 | |
+| biocontainers/bioconductor-qvalue:v2.6.0-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/r-other-mott-happy.hbrem:v2.4-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/python-pbcommand:v0.5.3-1-deb_cv1 | 🆗 | |
+| biocontainers/python-sqlsoup:v0.9.1-1-deb_cv1 | 🆗 | |
+| biocontainers/mindthegap:v2.0.1_cv1 | ⛔ | fails in start (glibc version) |
+| biocontainers/pwiz:phenomenal-v3.0.18205_cv1.2.54 | ⛔ | winetricks does not work |
+| biocontainers/python3-cutadapt:v1.12-2-deb_cv1 | 🆗 | |
+| biocontainers/otf-symbols-circos:v0.69.4dfsg-1-deb_cv1 | 🆗 | |
+| biocontainers/bioconductor-snpstats:v1.24.0dfsg-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/python3-sqlsoup:v0.9.1-1-deb_cv1 | 🆗 | |
+| biocontainers/python-tifffile:v20151006-1-deb_cv1 | 🆗 | |
+| biocontainers/bioconductor-affy:v1.52.0-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/python3-avro:v1.8.1dfsg-1-deb_cv1 | 🆗 | |
+| biocontainers/python-multipletau:v0.1.7ds-1-deb_cv1 | 🆗 | |
+| biocontainers/smrtanalysis-dev:v020161126-deb_cv1 | 🆗 | |
+| biocontainers/bioconductor-xvector:v0.14.0-1b1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/bioconductor-s4vectors:v0.12.1-2b1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/python-rdflib-jsonld:v0.4.0-2-deb_cv1 | 🆗 | |
+| biocontainers/filo:v1.1.0-3b1-deb_cv1 | 🆗 | |
+| biocontainers/openmolar:v1.0.15-gd81f9e5-1-deb_cv1 | 🆗 | |
+| biocontainers/python3-multipletau:v0.1.7ds-1-deb_cv1 | 🆗 | |
+| biocontainers/bioconductor-dnacopy:v1.48.0-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/peptimapper:v2.0.0_cv1 | 🆗 | |
+| biocontainers/python-hl7:v0.3.4-1-deb_cv1 | 🆗 | |
+| biocontainers/bioconductor-gviz:v1.18.1-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/python-pysam-tests:v0.10.0ds-2-deb_cv1 | 🆗 | |
+| biocontainers/python-pyfaidx:v0.4.8.1-1-deb_cv1 | 🆗 | |
+| biocontainers/python3-openslide:v1.1.1-2-deb_cv1 | 🆗 | |
+| biocontainers/python-biom-format:v2.1.5dfsg-7-deb_cv1 | 🆗 | |
+| biocontainers/python-ruffus:v2.6.3dfsg-4-deb_cv1 | 🆗 | |
+| biocontainers/python3-pysam:v0.10.0ds-2-deb_cv1 | 🆗 | |
+| biocontainers/python-schema-salad:v2.2.20170111180227-1-deb_cv1 | 🆗 | |
+| biocontainers/python-pysam:v0.10.0ds-2-deb_cv1 | 🆗 | |
+| biocontainers/python-cogent:v1.9-9-deb_cv1 | 🆗 | |
+| biocontainers/bioconductor-graph:v1.52.0-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/python-pyvcf:v0.6.8-1-deb_cv1 | 🆗 | |
+| biocontainers/biomaj:v1.2.3-11-deb_cv1 | 🆗 | |
+| biocontainers/bioconductor-variantannotation:v1.20.2-1b1-deb_cv1 | ⛔ | fails in start |
 | biocontainers/toil:v3.18.0-2-deb_cv1 | 🆗 | |
-| biocontainers/python3-mia:v0.1.9-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-freecontact:v1.1-2b2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-iranges:v2.8.1-1b1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/biomaj-properties:v1.2.3-11-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-deseq2:v1.14.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-ebseq:v1.14.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/stocsy:phenomenal-v0.1.9_cv0.3.2.1 | ⛔ | need further test/partially working |
-| biocontainers/predictprotein:v1.1.07-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-burrito:v0.9.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-corepywrap:v1.005-4b3-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-cobra-data:v0.5.9-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-ballview:v1.4.3beta1-3-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-biopython:v1.68dfsg-3-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/biosquid-dev:v1.9gcvs20050121-7-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-ball:v1.4.3beta1-3-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-clips:v1.0.7.348clips-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-casmoothing:v0.2-1b1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-dictobj:v0.4-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-visionegg:v1.2.1-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-fitbit:v0.2.4-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-openslide:v1.1.1-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-dendropy:v4.2.0dfsg-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-mia:v0.1.9-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-cobra:v0.5.9-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-intervaltree-bio:v1.0.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-biom-format:v2.1.5dfsg-7-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python-screed:v0.9-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-burrito:v0.9.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-pymummer:v0.10.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-pyvcf:v0.6.8-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-cobra:v0.5.9-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-biopython:v1.68dfsg-3-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-dictobj:v0.4-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-dendropy:v4.2.0dfsg-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-pyfaidx:v0.4.8.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-intervaltree-bio:v1.0.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-screed:v0.9-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/casmoothing:v0.2-1b1-deb-py2_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-biobase:v2.34.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-ruffus:v2.6.3dfsg-4-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-hypergraph:v1.46.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/sitplus:v1.0.3-5.1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-multtest:v2.30.0-1-deb_cv1 | ⛔ | need further test/partially working |
+| biocontainers/python3-mia:v0.1.9-1-deb_cv1 | 🆗 | |
+| biocontainers/python-freecontact:v1.1-2b2-deb_cv1 | 🆗 | |
+| biocontainers/bioconductor-iranges:v2.8.1-1b1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/biomaj-properties:v1.2.3-11-deb_cv1 | 🆗 | |
+| biocontainers/bioconductor-deseq2:v1.14.1-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/bioconductor-ebseq:v1.14.0-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/stocsy:phenomenal-v0.1.9_cv0.3.2.1 | 🆗 | |
+| biocontainers/predictprotein:v1.1.07-2-deb_cv1 | 🆗 | |
+| biocontainers/python-burrito:v0.9.1-1-deb_cv1 | 🆗 | |
+| biocontainers/python-corepywrap:v1.005-4b3-deb_cv1 | 🆗 | |
+| biocontainers/python-cobra-data:v0.5.9-1-deb_cv1 | 🆗 | |
+| biocontainers/python-ballview:v1.4.3beta1-3-deb_cv1 | 🆗 | |
+| biocontainers/python-biopython:v1.68dfsg-3-deb_cv1 | 🆗 | |
+| biocontainers/biosquid-dev:v1.9gcvs20050121-7-deb_cv1 | 🆗 | |
+| biocontainers/python-ball:v1.4.3beta1-3-deb_cv1 | 🆗 | |
+| biocontainers/python-clips:v1.0.7.348clips-2-deb_cv1 | 🆗 | |
+| biocontainers/python-casmoothing:v0.2-1b1-deb_cv1 | 🆗 | |
+| biocontainers/python-dictobj:v0.4-1-deb_cv1 | 🆗 | |
+| biocontainers/python-visionegg:v1.2.1-2-deb_cv1 | 🆗 | |
+| biocontainers/python-fitbit:v0.2.4-1-deb_cv1 | 🆗 | |
+| biocontainers/python-openslide:v1.1.1-2-deb_cv1 | 🆗 | |
+| biocontainers/python-dendropy:v4.2.0dfsg-1-deb_cv1 | 🆗 | |
+| biocontainers/python-mia:v0.1.9-1-deb_cv1 | 🆗 | |
+| biocontainers/python-cobra:v0.5.9-1-deb_cv1 | 🆗 | |
+| biocontainers/python-intervaltree-bio:v1.0.1-1-deb_cv1 | 🆗 | |
+| biocontainers/python3-biom-format:v2.1.5dfsg-7-deb_cv1 | 🆗 | |
+| biocontainers/python-screed:v0.9-2-deb_cv1 | 🆗 | |
+| biocontainers/python3-burrito:v0.9.1-1-deb_cv1 | 🆗 | |
+| biocontainers/python3-pymummer:v0.10.1-1-deb_cv1 | 🆗 | |
+| biocontainers/python3-pyvcf:v0.6.8-1-deb_cv1 | 🆗 | |
+| biocontainers/python3-cobra:v0.5.9-1-deb_cv1 | 🆗 | |
+| biocontainers/python3-biopython:v1.68dfsg-3-deb_cv1 | 🆗 | |
+| biocontainers/python3-dictobj:v0.4-1-deb_cv1 | 🆗 | |
+| biocontainers/python3-dendropy:v4.2.0dfsg-1-deb_cv1 | 🆗 | |
+| biocontainers/python3-pyfaidx:v0.4.8.1-1-deb_cv1 | 🆗 | |
+| biocontainers/python3-intervaltree-bio:v1.0.1-1-deb_cv1 | 🆗 | |
+| biocontainers/python3-screed:v0.9-2-deb_cv1 | 🆗 | |
+| biocontainers/casmoothing:v0.2-1b1-deb-py2_cv1 | 🆗 | |
+| biocontainers/bioconductor-biobase:v2.34.0-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/python3-ruffus:v2.6.3dfsg-4-deb_cv1 | 🆗 | |
+| biocontainers/bioconductor-hypergraph:v1.46.0-1-deb_cv1 | ⛔ | fails in start |
+| biocontainers/sitplus:v1.0.3-5.1-deb_cv1 | ⛔ | could not find lib_widget_base.so.1 |
+| biocontainers/bioconductor-multtest:v2.30.0-1-deb_cv1 | ⛔ | fails in start |
 | biocontainers/sitplus-data:v1.0.3-5.1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/python3-sphinxcontrib.autoprogram:v0.1.2-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/relion-binplusmpi:v1.4dfsg-2b2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/rpg:v1.1.0_cv1 | ⛔ | need further test/partially working |
+| biocontainers/python3-sphinxcontrib.autoprogram:v0.1.2-1-deb_cv1 | 🆗 | |
+| biocontainers/relion-binplusmpi:v1.4dfsg-2b2-deb_cv1 | 🆗 | |
+| biocontainers/rpg:v1.1.0_cv1 | 🆗 | |
 | biocontainers/yaha:v0.1.83-1-deb_cv1 | 🆗 | |
 | biocontainers/bioconductor-annotate:v1.52.1dfsg-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
 | biocontainers/bioconductor-biocgenerics:v0.20.0-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
