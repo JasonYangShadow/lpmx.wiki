@@ -26,12 +26,12 @@ LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/release
 | biocontainers/abacas:v1.3.1-5-deb_cv1 | 🆗 | |
 | biocontainers/transcriptclean:v2.0.2_cv1 | 🆗 |  |
 | biocontainers/freecontact:v1.1-4-deb-py2_cv1 | 🆗 | |
-| biocontainers/picard:v1.139_cv3 | ⛔ | need further test/partially working |
-| biocontainers/talon:v4.4_cv3 | ⛔ | need further test/partially working |
+| biocontainers/picard:v1.139_cv3 | 🆗 |  |
+| biocontainers/talon:v4.4_cv3 | ⛔ | pip does not work correctly |
 | biocontainers/fast5:v0.6.5-2b1-deb-py3_cv1 | 🆗 | |
 | biocontainers/csb:v1.2.5dfsg-3-deb-py3_cv1 | 🆗 | |
 | biocontainers/cutadapt:v1.18-1-deb-py3_cv1 | 🆗 | |
-| biocontainers/tpp:v5.2_cv1 | ⛔ | need further test/partially working |
+| biocontainers/tpp:v5.2_cv1 | 🚨 | conda does not work/tpp works |
 | biocontainers/colormap:v1.0.2-1-deb-py2_cv1 | 🆗 | |
 | biocontainers/bcbio:v1.1.2-3-deb-py3_cv1 | 🆗 | |
 | biocontainers/burrito:v0.9.1-3-deb-py3_cv1 | 🆗 | |
@@ -49,7 +49,7 @@ LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/release
 | biocontainers/cyvcf2:v0.10.4-1-deb-py3_cv1 | 🆗 | |
 | biocontainers/bamtools:v2.5.1dfsg-3-deb_cv1 | 🆗 | |
 | biocontainers/genometools:v1.5.10ds-3-deb_cv1 | 🆗 | |
-| biocontainers/bwakit:v0.7.15_cv1 | ⛔ | need further test/partially working |
+| biocontainers/bwakit:v0.7.15_cv1 | 🆗 | |
 | biocontainers/dendropy:v4.4.0-1-deb-py3_cv1 | 🆗 | |
 | biocontainers/htseq:v0.11.2-1-deb-py3_cv1 | 🆗 | |
 | biocontainers/matplotlib-venn:v0.11.5-5-deb-py3_cv1 | 🆗 | |
@@ -404,7 +404,7 @@ LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/release
 | biocontainers/lzstring:v1.0.4-1-deb-py3_cv1 | 🆗 | |
 | biocontainers/mobyle-utils:v1.5.5dfsg-6-deb_cv1 | 🆗 | |
 | biocontainers/lambda-align2:v2.0.0-6-deb_cv1 | 🆗 | |
-| biocontainers/jenkins_version:latest | ⛔ | need further test/partially working |
+| biocontainers/jenkins_version:latest | ⛔ | ERROR:root:Could not find Dockerfile None |
 | biocontainers/plink1.9:v1.90b6.6-181012-1-deb_cv1 | 🆗 | |
 | biocontainers/mia-viewit:v1.0.5-2-deb_cv1 | 🆗 | |
 | biocontainers/mobyle-tutorials:v1.5.0-4-deb_cv1 | 🆗 | |
@@ -713,20 +713,20 @@ LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/release
 | biocontainers/suffixfsm:v0.0git20150829.56e4718-2-deb_cv1 | 🆗 | |
 | biocontainers/treetime:v0.5.3-1-deb-py3_cv1 | 🆗 | |
 | biocontainers/spectra:v0.0.11-1-deb-py3_cv1 | 🆗 | |
-| biocontainers/peptideprophet:v201510131012_cv3 | ⛔ | need further test/partially working |
+| biocontainers/peptideprophet:v201510131012_cv3 | 🆗 | |
 | biocontainers/wgerman-medical:v20160103-3-deb_cv1 | 🆗 | |
 | biocontainers/seqmagick:v0.7.0-1-deb_cv1 | 🆗 | |
 | biocontainers/roguenarok:v1.0-3-deb_cv1 | 🆗 | |
 | biocontainers/smalr:v1.1dfsg-2-deb_cv1 | 🆗 | |
-| biocontainers/cpat:v1.2.4_cv2 | ⛔ | need further test/partially working |
-| biocontainers/philosopher:v2.0.0_cv2.0.0 | ⛔ | need further test/partially working |
-| biocontainers/openms:v1.11.1-3_cv2 | ⛔ | need further test/partially working |
-| biocontainers/dia-umpire:v1.4256_cv2 | ⛔ | need further test/partially working |
-| biocontainers/proteinprophet:v201510131012_cv4 | ⛔ | need further test/partially working |
-| biocontainers/fastxtools:v0.0.14_cv2 | ⛔ | need further test/partially working |
-| biocontainers/guidance2:v2.02_cv1 | ⛔ | need further test/partially working |
+| biocontainers/cpat:v1.2.4_cv2 | 🚨 | conda does not work|
+| biocontainers/philosopher:v2.0.0_cv2.0.0 | ⛔ | segmentation fault |
+| biocontainers/openms:v1.11.1-3_cv2 | ⛔ |OpenMSInfo segmentation fault|
+| biocontainers/dia-umpire:v1.4256_cv2 | ⛔ | comet component statically linked|
+| biocontainers/proteinprophet:v201510131012_cv4 | 🚨 | conda fails to start/proteinprophet works|
+| biocontainers/fastxtools:v0.0.14_cv2 | 🚨 | conda fails to start/fastxtools works|
+| biocontainers/guidance2:v2.02_cv1 | ⛔ | failed in start|
 | biocontainers/control-freec:v11.5_cv1 | 🚨 | conda list failed/python2 related problem |
-| biocontainers/anchore-cli:latest | ⛔ | need further test/partially working |
+| biocontainers/anchore-cli:latest | 🆗 | |
 | biocontainers/test-ci:v0.0.2_cv3 | ⛔ | need further test/partially working |
 | biocontainers/peptideshaker:v1.10.3_cv3 | ⛔ | need further test/partially working |
 | biocontainers/denovogui:v1.10.4_cv4 | ⛔ | need further test/partially working |
@@ -990,33 +990,33 @@ LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/release
 | biocontainers/relion-binplusmpi:v1.4dfsg-2b2-deb_cv1 | ⛔ | need further test/partially working |
 | biocontainers/rpg:v1.1.0_cv1 | ⛔ | need further test/partially working |
 | biocontainers/yaha:v0.1.83-1-deb_cv1 | 🆗 | |
-| biocontainers/bioconductor-annotate:v1.52.1dfsg-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-biocgenerics:v0.20.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-annotationhub:v2.6.4-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-altcdfenvs:v1-2.36.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-aroma.light:v3.4.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-annotationdbi:v1.36.1-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-biocparallel:v1.8.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-biomart:v2.30.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-biocinstaller:v1.24.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-biostrings:v2.42.1-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-genomeinfodb:v1.10.3-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-geneplotter:v1.52.0-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-genefilter:v1.56.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-biomformat:v1.2.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-genomicfeatures:v1.26.2-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-biovizbase:v1.22.0-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-genomicalignments:v1.10.0-1b1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-ensembldb:v1.6.2-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-go.db:v3.4.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-genomicranges:v1.26.2-1b1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-metagenomeseq:v1.16.0-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-mergeomics:v1.2.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-makecdfenv:v1.50.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-interactivedisplaybase:v1.12.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-limma:v3.30.8dfsg-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-phyloseq:v1.19.1-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-preprocesscore:v1.36.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-savr:v1.12.0-1-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-summarizedexperiment:v1.4.0-2-deb_cv1 | ⛔ | need further test/partially working |
-| biocontainers/bioconductor-shortread:v1.32.0-1b1-deb_cv1 | ⛔ | need further test/partially working |
+| biocontainers/bioconductor-annotate:v1.52.1dfsg-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-biocgenerics:v0.20.0-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-annotationhub:v2.6.4-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-altcdfenvs:v1-2.36.0-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-aroma.light:v3.4.0-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-annotationdbi:v1.36.1-2-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-biocparallel:v1.8.1-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-biomart:v2.30.0-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-biocinstaller:v1.24.0-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-biostrings:v2.42.1-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-genomeinfodb:v1.10.3-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-geneplotter:v1.52.0-2-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-genefilter:v1.56.0-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-biomformat:v1.2.0-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-genomicfeatures:v1.26.2-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-biovizbase:v1.22.0-2-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-genomicalignments:v1.10.0-1b1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-ensembldb:v1.6.2-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-go.db:v3.4.0-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-genomicranges:v1.26.2-1b1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-metagenomeseq:v1.16.0-2-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-mergeomics:v1.2.0-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-makecdfenv:v1.50.0-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-interactivedisplaybase:v1.12.0-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-limma:v3.30.8dfsg-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-phyloseq:v1.19.1-2-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-preprocesscore:v1.36.0-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-savr:v1.12.0-1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-summarizedexperiment:v1.4.0-2-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
+| biocontainers/bioconductor-shortread:v1.32.0-1b1-deb_cv1 | ⛔ |failed in start,could create container but failed in running any programs |
