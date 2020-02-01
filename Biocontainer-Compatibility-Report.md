@@ -11,7 +11,7 @@ Host OS Info
 LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/releases/tag/v1.3
 
 | Container Name | Result | Notice | Last Update |
-| :------------: | :----: | :----: | :----: |
+| --- | --- | --- | --- |
 | biocontainers/tabix:v1.9-11-deb_cv1 | 🆗 | |2019-10-21T12:26:11.154352Z|
 | biocontainers/vcftools:v0.1.16-1-deb_cv1 | 🆗 | |2019-10-21T13:05:57.828215Z|
 | biocontainers/blast:v2.2.31_cv2 | 🆗 | |2018-11-21T17:23:57.219214Z|
