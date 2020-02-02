@@ -736,13 +736,13 @@ LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/release
 | biocontainers/clustal-omega:v1.2.1_cv5 | 🆗 | |2019-01-10T14:44:11.90477Z|
 | biocontainers/proteowizard:v3_0_9740_cv2 | ⛔ | statically linked|2018-11-21T16:46:52.056396Z|
 | biocontainers/mzquality:phenomenal-v0.9.5_cv0.9.5.15 | ⛔ | need further test/partially working |2018-06-25T12:17:58.799381Z|
-| biocontainers/msgfp:v9949_cv4 | ⛔ | need further test/partially working |2019-01-10T14:50:08.354059Z|
+| biocontainers/msgfp:v9949_cv4 | 🆗 | |2019-01-10T14:50:08.354059Z|
 | biocontainers/spectra-cluster-cli:vv1.1.2_cv1 | ⛔ | need further test/partially working |2019-01-10T15:41:32.876731Z|
-| biocontainers/novor:v1b_cv5 | ⛔ | need further test/partially working |2019-01-10T15:48:45.998248Z|
-| biocontainers/pia:v1.3.0_cv2 | ⛔ | need further test/partially working |2019-01-10T15:11:33.261225Z|
-| biocontainers/msamanda:v1.0.0.5242_cv4 | ⛔ | need further test/partially working |2019-01-10T15:24:07.747025Z|
-| biocontainers/percolator:v3.0_cv4 | ⛔ | need further test/partially working |2019-01-10T15:32:40.246381Z|
-| biocontainers/xtandem:15-12-15-2 | ⛔ | need further test/partially working |2018-03-27T02:32:10.1022Z|
+| biocontainers/novor:v1b_cv5 | 🆗 | |2019-01-10T15:48:45.998248Z|
+| biocontainers/pia:v1.3.0_cv2 | 🆗 | |2019-01-10T15:11:33.261225Z|
+| biocontainers/msamanda:v1.0.0.5242_cv4 | 🆗 | |2019-01-10T15:24:07.747025Z|
+| biocontainers/percolator:v3.0_cv4 | 🆗 | |2019-01-10T15:32:40.246381Z|
+| biocontainers/xtandem:15-12-15-2 | 🆗 | |2018-03-27T02:32:10.1022Z|
 | biocontainers/metabomatching:phenomenal-v0.2.1_cv0.5.67 | ⛔ | need further test/partially working |2018-06-30T09:40:51.854042Z|
 | biocontainers/phenomenal-portal:latest | ⛔ | need further test/partially working |2019-07-04T07:59:57.719232Z|
 | biocontainers/cava:v1.1.1_cv2 | ⛔ | need further test/partially working |2019-01-10T16:00:20.917271Z|
@@ -751,7 +751,7 @@ LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/release
 | biocontainers/ms-vfetc:phenomenal-v0.6_cv1.1.27 | ⛔ | need further test/partially working |2018-07-06T09:17:21.649773Z|
 | biocontainers/isatab-create:phenomenal-v0.10.2_cv0.5.4.81 | ⛔ | need further test/partially working |2018-07-28T09:22:50.455208Z|
 | biocontainers/galaxy-rna-seq-training:readme-patching | ⛔ | need further test/partially working |2017-05-17T19:16:35.058948Z|
-| biocontainers/crux:v3.2_cv3 | ⛔ | need further test/partially working |2019-02-01T11:29:42.45586Z|
+| biocontainers/crux:v3.2_cv3 | 🆗 | |2019-02-01T11:29:42.45586Z|
 | biocontainers/iso2flux:phenomenal-v0.7.1_cv2.1.60 | ⛔ | need further test/partially working |2018-07-31T11:40:34.690977Z|
 | biocontainers/pepnovop:20120423 | ⛔ | need further test/partially working |2018-03-27T00:17:36.308553Z|
 | biocontainers/saintq:v0.0.2_cv3 | ⛔ | need further test/partially working |2019-01-10T14:36:56.738623Z|
@@ -780,10 +780,10 @@ LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/release
 | biocontainers/ddi-web-app:latest | ⛔ | need further test/partially working |2016-11-02T13:02:35.240943Z|
 | biocontainers/multivariate:phenomenal-v2.3.12_cv1.3.24 | ⛔ | need further test/partially working |2018-07-01T22:15:14.725075Z|
 | biocontainers/metfrag-cli:phenomenal-v2.4.5_cv0.4.28 | ⛔ | need further test/partially working |2018-06-22T09:24:37.938623Z|
-| biocontainers/tophat:v2.1.1_cv3 | ⛔ | need further test/partially working |2019-05-20T08:16:34.910529Z|
-| biocontainers/transformation:phenomenal-v2.2.2_cv1.2.8 | ⛔ | need further test/partially working |2018-03-08T15:58:17.913874Z|
+| biocontainers/tophat:v2.1.1_cv3 | 🆗 | |2019-05-20T08:16:34.910529Z|
+| biocontainers/transformation:phenomenal-v2.2.2_cv1.2.8 | ⛔ | R is not working|2018-03-08T15:58:17.913874Z|
 | biocontainers/escher-fluxomics:phenomenal-v1.6.0-beta.4_cv1.1.20 | ⛔ | need further test/partially working |2018-07-31T13:00:23.44755Z|
-| biocontainers/batman:phenomenal-v1.2.12.0_cv1.1.72 | ⛔ | need further test/partially working |2018-02-21T23:58:28.161802Z|
+| biocontainers/batman:phenomenal-v1.2.12.0_cv1.1.72 | ⛔ | R is not working |2018-02-21T23:58:28.161802Z|
 | biocontainers/isa2w4m:phenomenal-v1.1.0_cv1.4.11 | ⛔ | need further test/partially working |2018-01-22T10:10:35.298677Z|
 | biocontainers/htslib:v1.2.1_cv3 | ⛔ | need further test/partially working |2019-05-20T08:25:45.816247Z|
 | biocontainers/xcms:phenomenal-v3.0.0_cv0.1.76 | ⛔ | need further test/partially working |2018-01-22T18:50:13.993589Z|
@@ -809,40 +809,40 @@ LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/release
 | biocontainers/rbase:phenomenal-v3.4.3-1xenial0_cv0.3.17 | ⛔ | need further test/partially working |2018-01-19T17:32:43.930363Z|
 | biocontainers/container-mtbls-dwnld:latest | ⛔ | need further test/partially working |2017-02-07T17:24:50.659128Z|
 | biocontainers/soap-nmr:phenomenal-v1.0_cv0.4.1016 | ⛔ | need further test/partially working |2017-07-06T13:06:10.052002Z|
-| biocontainers/gcta:v1.24.7_cv3 | ⛔ | need further test/partially working |2019-05-20T07:52:27.639097Z|
-| biocontainers/sbml2metexplorejsongraph:phenomenal-v1.2_cv1.1.7 | ⛔ | need further test/partially working |2017-06-30T10:32:07.396886Z|
-| biocontainers/luigi:phenomenal-v2.6.0_cv0.1.6 | ⛔ | need further test/partially working |2017-07-18T09:55:28.397841Z|
-| biocontainers/telescoper:v1.0.0_cv3 | ⛔ | need further test/partially working |2019-05-20T08:22:44.430556Z|
+| biocontainers/gcta:v1.24.7_cv3 | 🆗 | |2019-05-20T07:52:27.639097Z|
+| biocontainers/sbml2metexplorejsongraph:phenomenal-v1.2_cv1.1.7 | 🆗 | |2017-06-30T10:32:07.396886Z|
+| biocontainers/luigi:phenomenal-v2.6.0_cv0.1.6 | ⛔ |could not create container |2017-07-18T09:55:28.397841Z|
+| biocontainers/telescoper:v1.0.0_cv3 | 🆗 | |2019-05-20T08:22:44.430556Z|
 | biocontainers/speaq:phenomenal-v2.3.1_cv1.0.1.13 | ⛔ | need further test/partially working |2018-06-22T11:32:40.109799Z|
 | biocontainers/shotmap:v1.0.0_cv3 | ⛔ | need further test/partially working |2019-05-20T08:15:48.936004Z|
 | biocontainers/tool-generic_filter:phenomenal-vphenomenal_2017.12.12_cv0.2.3 | ⛔ | need further test/partially working |2018-07-18T21:57:01.379982Z|
 | biocontainers/raremetalworker:v4.13.7_cv3 | ⛔ | need further test/partially working |2019-05-20T08:24:22.160094Z|
-| biocontainers/magicblast:v1.3.0_cv5 | ⛔ | need further test/partially working |2019-05-20T07:55:23.971456Z|
-| biocontainers/pepnovo:v20120423_cv3 | ⛔ | need further test/partially working |2019-01-10T14:27:27.787479Z|
-| biocontainers/gapcloser:v1.12-r6_cv3 | ⛔ | need further test/partially working |2019-05-20T07:52:33.617859Z|
-| biocontainers/dictobj:v0.4-1-deb-py2_cv1 | ⛔ | need further test/partially working |2018-06-01T09:58:39.250526Z|
-| biocontainers/danpos:v2.2.2_cv3 | ⛔ | need further test/partially working |2019-05-20T08:43:37.171765Z|
+| biocontainers/magicblast:v1.3.0_cv5 | 🆗 | |2019-05-20T07:55:23.971456Z|
+| biocontainers/pepnovo:v20120423_cv3 | 🆗 | |2019-01-10T14:27:27.787479Z|
+| biocontainers/gapcloser:v1.12-r6_cv3 | ⛔ | Gapcolser encounters segmentation fault |2019-05-20T07:52:33.617859Z|
+| biocontainers/dictobj:v0.4-1-deb-py2_cv1 | 🆗 | |2018-06-01T09:58:39.250526Z|
+| biocontainers/danpos:v2.2.2_cv3 | 🚨 | could not import numpy |2019-05-20T08:43:37.171765Z|
 | biocontainers/zorro:v1.0.0_cv2 | ⛔ | need further test/partially working |2019-01-10T14:30:05.841367Z|
 | biocontainers/famli:v1.0_cv2 | ⛔ | need further test/partially working |2019-01-10T15:17:39.361525Z|
 | biocontainers/partitionfinder2:v2.1.1_cv3 | ⛔ | need further test/partially working |2019-05-20T08:13:01.293534Z|
 | biocontainers/tpmcalculator:v0.0.1_cv5 | ⛔ | need further test/partially working |2019-05-20T08:22:11.113504Z|
 | biocontainers/univariate:phenomenal-v2.2.6_cv1.3.32 | ⛔ | need further test/partially working |2018-07-01T22:14:17.43687Z|
-| biocontainers/seq_crumbs:v0.1.9_cv3 | ⛔ | need further test/partially working |2019-05-20T09:20:42.764412Z|
+| biocontainers/seq_crumbs:v0.1.9_cv3 | 🚨 | python2 crashed |2019-05-20T09:20:42.764412Z|
 | biocontainers/dimspy:phenomenal-v1.1.0_cv1.1.13 | ⛔ | need further test/partially working |2018-02-26T13:30:47.294809Z|
 | biocontainers/pymol-jupiter:v1.0.0_cv2 | ⛔ | need further test/partially working |2019-01-10T15:03:25.203463Z|
 | biocontainers/eosc-pilot:v1.0-remastering_cv1.0 | ⛔ | need further test/partially working |2018-10-18T17:16:01.229643Z|
 | biocontainers/progressivecactus:0.1 | ⛔ | need further test/partially working |2018-03-16T21:38:02.461992Z|
 | biocontainers/normalization:phenomenal-v1.0.6_cv1.1.3 | ⛔ | need further test/partially working |2018-03-08T15:58:13.363579Z|
 | biocontainers/isa-extractor:phenomenal-v1.1.3_cv1.0.5 | ⛔ | need further test/partially working |2018-06-30T23:43:53.80204Z|
-| biocontainers/gatk:v3.4_cv1 | ⛔ | need further test/partially working |2018-04-04T09:43:14.728993Z|
-| biocontainers/aliscore:v2.0_cv4 | ⛔ | need further test/partially working |2019-05-20T08:01:59.424873Z|
+| biocontainers/gatk:v3.4_cv1 | 🆗 | |2018-04-04T09:43:14.728993Z|
+| biocontainers/aliscore:v2.0_cv4 | 🆗 | |2019-05-20T08:01:59.424873Z|
 | biocontainers/frc_align:v20150723_cv3 | ⛔ | need further test/partially working |2019-05-20T08:52:40.248149Z|
 | biocontainers/jbrowse:v1.11.6_cv2 | ⛔ | need further test/partially working |2019-01-10T15:33:29.991625Z|
 | biocontainers/ecomet:phenomenal-v1.1_cv0.3.39 | ⛔ | need further test/partially working |2018-07-12T13:51:42.299963Z|
-| biocontainers/coregenebuilder:v1.0_cv2 | ⛔ | need further test/partially working |2019-05-20T07:54:26.638067Z|
-| biocontainers/diffexpir:v0.0.1_cv5 | ⛔ | need further test/partially working |2019-05-20T07:50:18.156808Z|
-| biocontainers/integron-finder:v1.5.1_cv2 | ⛔ | need further test/partially working |2019-05-20T06:55:01.704374Z|
-| biocontainers/bior_annotate:v2.1.1_cv2 | ⛔ | need further test/partially working |2019-05-20T08:33:07.52898Z|
+| biocontainers/coregenebuilder:v1.0_cv2 | 🆗 | |2019-05-20T07:54:26.638067Z|
+| biocontainers/diffexpir:v0.0.1_cv5 | 🆗 | |2019-05-20T07:50:18.156808Z|
+| biocontainers/integron-finder:v1.5.1_cv2 | 🆗 | |2019-05-20T06:55:01.704374Z|
+| biocontainers/bior_annotate:v2.1.1_cv2 | 🆗 | |2019-05-20T08:33:07.52898Z|
 | biocontainers/python-bz2file:v0.98-1-deb_cv1 | 🆗 | |2018-04-05T07:58:40.245358Z|
 | biocontainers/visionegg:v1.2.1-2-deb-py2_cv1 | 🆗 | |2018-06-18T08:01:58.001066Z|
 | biocontainers/python-kineticstools:v0.6.120161222-1-deb_cv1 | 🆗 | |2018-04-05T08:23:17.478182Z|
