@@ -4,10 +4,10 @@ We tested containers compatibility available on [https://hub.docker.com/u/biocon
 
 We use this tool (https://github.com/JasonYangShadow/show_image_tag) to retrieve all images and associated tags info from DockerHub. Then use this tool (https://github.com/JasonYangShadow/show_image_history) to test automatically. 
 
-🆗 -> Software **may** work properly inside LPMX
-⛔ -> Based on our test, software failed working inside LPMX, the reason is listed in 'Notice' column
-🚨 -> Software is partially working, details are listed in 'Notice' column
-❓ -> Not tested yet
+🆗 -> Software **may** work properly inside LPMX  
+⛔ -> Based on our test, software failed working inside LPMX, the reason is listed in 'Notice' column  
+🚨 -> Software is partially working, details are listed in 'Notice' column  
+❓ -> Not tested yet  
 
 Host OS Info
 
