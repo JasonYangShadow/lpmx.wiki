@@ -3,21 +3,21 @@
 We tested containers compatibility available on [https://hub.docker.com/u/biocontainers](https://hub.docker.com/u/biocontainers) As LPMX itself is targeting at the enhancement of bioinformatics research.
 
 We use this tool (https://github.com/JasonYangShadow/show_image_tag) to retrieve all images and associated tags info from DockerHub. Then use this tool (https://github.com/JasonYangShadow/show_image_history) to test automatically. 
-
-🆗 -> Software **may** work properly inside LPMX  
+ 
+💯 -> Tested manually, and worked in LPMX
+🆗 -> Software **may && should** work properly inside LPMX(Marked by script though certain rules)
 ⛔ -> Based on our test, software failed working inside LPMX, the reason is listed in 'Notice' column  
 🚨 -> Software is partially working, details are listed in 'Notice' column  
 ❓ -> Not tested yet  
 
-Host OS Info
-
+Host OS Info 
 ![image-20200123151011541](figures/os.png)
 
 LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/releases/tag/v1.3
 
 | Container Name | Result | Notice | Last Update |
 | --- | --- | --- | --- |
-| biocontainers/tabix:v1.9-11-deb_cv1 | 🆗 | |2019-10-21T12:26:11.154352Z|
+| biocontainers/tabix:v1.9-11-deb_cv1 | 💯 | |2019-10-21T12:26:11.154352Z|
 | biocontainers/vcftools:v0.1.16-1-deb_cv1 | 🆗 | |2019-10-21T13:05:57.828215Z|
 | biocontainers/blast:v2.2.31_cv2 | 🆗 | |2018-11-21T17:23:57.219214Z|
 | biocontainers/biocontainers:latest | 🆗 | |2018-11-15T14:31:02.869477Z|
