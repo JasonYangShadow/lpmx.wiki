@@ -18,9 +18,9 @@ LPMX version: alpha-1.3 built in https://github.com/JasonYangShadow/lpmx/release
 | Container Name | Result | Notice | Last Update |
 | --- | --- | --- | --- |
 | biocontainers/tabix:v1.9-11-deb_cv1 | 💯 | |2019-10-21T12:26:11.154352Z|
-| biocontainers/vcftools:v0.1.16-1-deb_cv1 | 🆗 | |2019-10-21T13:05:57.828215Z|
-| biocontainers/blast:v2.2.31_cv2 | 🆗 | |2018-11-21T17:23:57.219214Z|
-| biocontainers/biocontainers:latest | 🆗 | |2018-11-15T14:31:02.869477Z|
+| biocontainers/vcftools:v0.1.16-1-deb_cv1 | 💯 | |2019-10-21T13:05:57.828215Z|
+| biocontainers/blast:v2.2.31_cv2 | 💯 | |2018-11-21T17:23:57.219214Z|
+| biocontainers/biocontainers:latest | 🚨 | conda fails with ruamel_yaml, better install miniconda2 from scratch |2018-11-15T14:31:02.869477Z|
 | biocontainers/fastqc:v0.11.8dfsg-2-deb_cv1 | 🆗 | |2019-09-12T09:48:54.233438Z|
 | biocontainers/bcftools:v1.9-1-deb_cv1 | 🆗 | |2019-08-06T15:17:21.76845Z|
 | biocontainers/bedtools:v2.27.1dfsg-4-deb_cv1 | 🆗 | |2019-08-06T15:23:50.12473Z|
