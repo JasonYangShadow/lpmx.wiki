@@ -1,3 +1,5 @@
+[HOME](https://github.com/JasonYangShadow/lpmx/wiki)  |  [Biocontainer Compatibility Report](https://github.com/JasonYangShadow/lpmx/wiki/Biocontainer-Compatibility-Report)  |  [Package Installation Benchmark](https://github.com/JasonYangShadow/lpmx/wiki/Package-Installation-Benchmark) | [GPGPU Access](https://github.com/JasonYangShadow/lpmx/wiki/GPGPU)
+
 # GPGPU Access
 
 LPMX provides end-users an easy way to access hardware resources such as GPGPU. Technically speaking, LPMX uses LD_PRELOAD hack to filter and manipulate system calls requested by processes, therefore, it is very easy to allow processes to get access to hardware resources, for example, by default the /dev and /sys mounts in the host are mapped into containers so that any processes isolated by LPMX still can directly access these mounts without any settings.
