@@ -1,5 +1,9 @@
 [HOME](https://github.com/JasonYangShadow/lpmx/wiki)  |  [Biocontainer Compatibility Report](https://github.com/JasonYangShadow/lpmx/wiki/Biocontainer-Compatibility-Report)  |  [Package Installation Benchmark](https://github.com/JasonYangShadow/lpmx/wiki/Package-Installation-Benchmark) | [GPGPU Access](https://github.com/JasonYangShadow/lpmx/wiki/GPGPU)
 
+# A LPMX Manual PDF
+We created a tiny LPMX manual containing figures and descriptions.
+
+[LPMX Manual(Updated 2020-11-29)](LPMX%20Manual.pdf)
 # All Commands
 
 ```
