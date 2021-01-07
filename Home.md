@@ -1,4 +1,4 @@
-[HOME](https://github.com/JasonYangShadow/lpmx/wiki)  |  [Biocontainer Compatibility Report](https://github.com/JasonYangShadow/lpmx/wiki/Biocontainer-Compatibility-Report)  |  [Package Installation Benchmark](https://github.com/JasonYangShadow/lpmx/wiki/Package-Installation-Benchmark) | [GPGPU Access](https://github.com/JasonYangShadow/lpmx/wiki/GPGPU)
+[HOME](https://github.com/JasonYangShadow/lpmx/wiki)  |  [Biocontainer Compatibility Report](https://github.com/JasonYangShadow/lpmx/wiki/Biocontainer-Compatibility-Report)  |  [Package Installation Benchmark](https://github.com/JasonYangShadow/lpmx/wiki/Package-Installation-Benchmark) | [GPGPU Access](https://github.com/JasonYangShadow/lpmx/wiki/GPGPU) | [Containerize Canu Assembler](https://github.comJasonYangShadow/lpmx/wiki/canu-assembler) | [Composability Feature](https://github.comJasonYangShadow/lpmx/wiki/composability)
 
 # A LPMX Manual PDF
 We created a tiny LPMX manual containing figures and descriptions.
@@ -47,7 +47,7 @@ Use "lpmx [command] --help" for more information about a command.
 > "./lpmx init -d dependency_package_path"
 3. 'lpmx docker search ubuntu' to search available images on docker hub, here using ubuntu as an example.
 4. 'lpmx docker download ubuntu:14.04' to download the image from docker hub, remember to use "image:tag".  
-> For offline users, please use 'lpmx docker commit container_id' to commit container to image, which is similar to command 'docker commit', for migration or images transmission among different machinese, use 'lpmx docker package image_name' to generate tar ball. Copy this tar ball to new machine, then use 'lpmx docker add tar_ball' to your new lpmx system.
+> For offline users, please use 'lpmx docker commit container_id' to commit container to image, which is similar to command 'docker commit', for migration or images transmission among different machines, use 'lpmx docker package image_name' to generate tar ball. Copy this tar ball to new machine, then use 'lpmx docker add tar_ball' to your new lpmx system.
 
 5. 'lpmx docker create ubuntu:14.04' to create container based on the already downloaded image.  
    And now you should be inside container.

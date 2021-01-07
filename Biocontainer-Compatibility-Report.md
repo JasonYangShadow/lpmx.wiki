@@ -1,9 +1,9 @@
-[HOME](https://github.com/JasonYangShadow/lpmx/wiki)  |  [Biocontainer Compatibility Report](https://github.com/JasonYangShadow/lpmx/wiki/Biocontainer-Compatibility-Report)  |  [Package Installation Benchmark](https://github.com/JasonYangShadow/lpmx/wiki/Package-Installation-Benchmark) | [GPGPU Access](https://github.com/JasonYangShadow/lpmx/wiki/GPGPU)
+[HOME](https://github.com/JasonYangShadow/lpmx/wiki)  |  [Biocontainer Compatibility Report](https://github.com/JasonYangShadow/lpmx/wiki/Biocontainer-Compatibility-Report)  |  [Package Installation Benchmark](https://github.com/JasonYangShadow/lpmx/wiki/Package-Installation-Benchmark) | [GPGPU Access](https://github.com/JasonYangShadow/lpmx/wiki/GPGPU) | [Containerize Canu Assembler](https://github.comJasonYangShadow/lpmx/wiki/canu-assembler) | [Composability Feature](https://github.comJasonYangShadow/lpmx/wiki/composability)
 
 We tested containers compatibility available on [https://hub.docker.com/u/biocontainers](https://hub.docker.com/u/biocontainers) As LPMX itself is targeting at the enhancement of bioinformatics research.
 
 We use this tool (https://github.com/JasonYangShadow/show_image_tag) to retrieve all images and associated tags info from DockerHub. Then use this tool (https://github.com/JasonYangShadow/show_image_history) to test automatically. 
- 
+
 💯 -> Tested manually, and worked in LPMX  
 🆗 -> Software **may && should** work properly inside LPMX(Marked by script though certain rules)  
 ⛔ -> Based on our test, software failed working inside LPMX, the reason is listed in 'Notice' column  
