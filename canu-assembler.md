@@ -40,7 +40,7 @@ LPMX solves this issue in novelty via its composability feature, as it is extrem
 
    then test if canu assembler works inside containers
 
-   ![canu work](/Users/jason/Git/lpmx.wiki/figures/canu work.png)
+   ![canu work](figures/canu%20work.png)
 
 2. To make sure qsub, qhost and other SGE commands available inside containers
 
@@ -83,7 +83,7 @@ LPMX solves this issue in novelty via its composability feature, as it is extrem
 
    previous settings will be returned:
 
-   ![canu get](/Users/jason/Git/lpmx.wiki/figures/canu get.png)
+   ![canu get](figures/canu%20get.png)
 
     then to enable executable mapping in the air
 
@@ -93,6 +93,6 @@ LPMX solves this issue in novelty via its composability feature, as it is extrem
 
     then exposed commands should be visible inside containers as shown in the following figure
 
-   ![canu qhost](/Users/jason/Git/lpmx.wiki/figures/canu qhost.png)
+   ![canu qhost](figures/canu%20qhost.png)
 
        3. Run canu assembler as usual, as qsub is trapped inside containers and replaced by the fakeqsub, the fakeqsub will generate a wrapping script when qsub is called via the canu assembler ,which will be dispatched to other computing node for further steps.

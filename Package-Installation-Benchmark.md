@@ -4,5 +4,14 @@ We installed common software/packages in the same environment(VirtualBox Instanc
 
 The result shows that LPMX has performance overhead issue because of file operation related system calls reimplementation and layer searching procedure. And performance overhead becomes even worse when the layer count increases.
 
-<iframe width="800" height="600" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRseSt8EFlGVcVECXwoRWM_mQ7FtHKEoYhLc5wMh9AXEIlBN-0TW_aetbjm41RXI_QGrLLLySzwYMhD/pubhtml?widget=true&amp;headers=false"></iframe>
+The following figure shows the package installation and compiling performance overhead, as shown in the figure, installing and compiling packages inside LPMX suffers performance overhead to some extend.
 
+![package installation](figures/package%20installation.png)
+
+The following figure shows the container creation and destroy speed, compared to other implementations, the speed of LPMX is really fast because of the UUFS implementation inside. 
+
+![container](figures/container%20creation.png)
+
+Detailed experiment data is available here:
+
+https://docs.google.com/spreadsheets/d/1GJ5WsRcC_QdIgUI355k0aHXRuoIRvxHe_MSZqcqVLkU/edit?usp=sharing
