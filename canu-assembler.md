@@ -95,4 +95,4 @@ LPMX solves this issue in novelty via its composability feature, as it is extrem
 
    ![canu qhost](figures/canu%20qhost.png)
 
-       3. Run canu assembler as usual, as qsub is trapped inside containers and replaced by the fakeqsub, the fakeqsub will generate a wrapping script when qsub is called via the canu assembler ,which will be dispatched to other computing node for further steps.
+  3. Run canu assembler as usual, as qsub is trapped inside containers and replaced by the fakeqsub, the fakeqsub will generate a wrapping script when qsub is called via the canu assembler ,which will be dispatched to other computing node for further steps.
