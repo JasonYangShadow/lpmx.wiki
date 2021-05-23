@@ -1,9 +1,5 @@
-[HOME](https://github.com/JasonYangShadow/lpmx/wiki)  |  [Biocontainer Compatibility Report](https://github.com/JasonYangShadow/lpmx/wiki/Biocontainer-Compatibility-Report)  |  [Package Installation Benchmark](https://github.com/JasonYangShadow/lpmx/wiki/Package-Installation-Benchmark) | [GPGPU Access](https://github.com/JasonYangShadow/lpmx/wiki/GPGPU) | [Containerize Canu Assembler](https://github.com/JasonYangShadow/lpmx/wiki/canu-assembler) | [Composability Feature](https://github.com/JasonYangShadow/lpmx/wiki/composability)
+[HOME](https://github.com/JasonYangShadow/lpmx/wiki)  |  [Biocontainer Compatibility Report](https://github.com/JasonYangShadow/lpmx/wiki/Biocontainer-Compatibility-Report)  |  [Package Installation Benchmark](https://github.com/JasonYangShadow/lpmx/wiki/Package-Installation-Benchmark) | [GPGPU Access](https://github.com/JasonYangShadow/lpmx/wiki/GPGPU) | [Containerize Canu Assembler](https://github.com/JasonYangShadow/lpmx/wiki/canu-assembler) | [Composability Feature](https://github.com/JasonYangShadow/lpmx/wiki/composability) | [Developer Notice](https://github.com/JasonYangShadow/lpmx/wiki/developer-notice)
 
-# A LPMX Manual PDF
-We created a tiny LPMX manual containing figures and descriptions.
-
-[LPMX Manual(Updated 2020-11-29)](LPMX%20Manual.pdf)
 # All Commands
 
 ```
@@ -34,17 +30,22 @@ Flags:
 Use "lpmx [command] --help" for more information about a command.
 ```
 
-### Common Steps for Beginners
+## Common Steps for Beginners
 1. Download lpmx from [lpmx release page](https://github.com/JasonYangShadow/lpmx/releases), currently only the Linux x86_64 is supported. Though we can compile binaries as well as libraries for x86 architecture, our primary goal is supporting x86_64 arch.
+![lpmx binary installation](figures/lpmx%20binary%20installment.png)
 
 2. chmod a+x lpmx && ./lpmx init
 
    lpmx will automatically download its dependencies and initialize itself.  
+
 > For offline initialization, please download dependency from [github](https://github.com/JasonYangShadow/LPMXSettingRepository))
 >
 > The command for offline initialization is:
 >
 > "./lpmx init -d dependency_package_path"
+
+![lpmx initialization](figures/lpmx%20initialization.png)
+
 3. 'lpmx docker search ubuntu' to search available images on docker hub, here using ubuntu as an example.
 4. 'lpmx docker download ubuntu:14.04' to download the image from docker hub, remember to use "image:tag".  
 > For offline users, please use 'lpmx docker commit container_id' to commit container to image, which is similar to command 'docker commit', for migration or images transmission among different machines, use 'lpmx docker package image_name' to generate tar ball. Copy this tar ball to new machine, then use 'lpmx docker add tar_ball' to your new lpmx system.
@@ -52,24 +53,10 @@ Use "lpmx [command] --help" for more information about a command.
 5. 'lpmx docker create ubuntu:14.04' to create container based on the already downloaded image.  
    And now you should be inside container.
 
-### 'lpmx init' command is used for initializing the basic system folder of lpmx, it stores information of containers and other information(Users should call this command before using lpmx)
-
+## LPMX Docker related sub-commands
+---
+### 'lpmx docker' is a sub-command to process Docker images on DockerHub, by using this command, users can search, download, create and package container based on Docker images.
 ```
-init command is the basic command of lpmx, which is used for initializing lpmx system
-
-Usage:
-  lpmx init [flags]
-
-Flags:
-  -d, --dependency string   dependency tar ball(optional)
-  -h, --help                help for init
-  -r, --reset               initialize by force(optional)
-```
-* 'lpmx init' supports offline initialization with dependency tar ball, i.e, 'lpmx init -d dependency.tar.gz', initializing lpmx in offline mode. 
-
-### 'lpmx docker' command is our newly added command targeting support Docker images on DockerHub, by using this command, users can search, download, create and package container based on docker images.
-```
-docker command is the advanced comand of lpmx, which is used for executing docker related commands
 
 Usage:
   lpmx docker [command]
@@ -93,50 +80,170 @@ Flags:
 Use "lpmx docker [command] --help" for more information about a command.
 ```
 ### Introduction of lpmx docker sub-command
-- 'lpmx docker add' -> add local image packaged via command 'lpmx docker package' 
-- 'lpmx docker commit' -> commit container to image (similar to 'docker commit')
-- 'lpmx docker create' -> create contaienr based on downloaded docker images from Docker Hub
-- 'lpmx docker delete' -> delete local downloaed Docker images
-- 'lpmx docker download' -> download docker images from Docker Hub
-- 'lpmx docker fastrun' -> create, run and destroy a container in a fast way, it is usually used for fast testing
-- 'lpmx docker list' -> list all downloaded Docker images
-- 'lpmx docker load' -> load the 'docker save' generated tar ball
-- 'lpmx docker package' -> package local images to tar balls
-- 'lpmx docker reset' -> reset downloaded images(re-extraction)
-- 'lpmx docker search' -> search images on Docker Hub
+- 'lpmx docker add':
+  -  add local image packaged via command 'lpmx docker package' 
+- 'lpmx docker commit':
+  - commit container content(similar to 'docker commit')
+- 'lpmx docker create':
+  - create contaienr based on downloaded docker images from Docker Hub
+- 'lpmx docker delete':
+  - delete local downloaed Docker images
+- 'lpmx docker download':
+  - download docker images from Docker Hub
+- 'lpmx docker fastrun':
+  - create, run and destroy a container in a fast way, it is usually used for fast testing
+- 'lpmx docker list':
+  - list all downloaded Docker images
+- 'lpmx docker load':
+  - load the 'docker save' generated tar ball
+- 'lpmx docker package':
+  - package local images to tar balls
+- 'lpmx docker reset':
+  - reset downloaded images(re-extraction)
+- 'lpmx docker search':
+  - search images on Docker Hub
 
-#### Examples for docker sub-command:
-> (command) lpmx docker search ubuntu  
-> (result)  
-> Name: ubuntu, Available Tags: [10.04 12.04.5 12.04 12.10 13.04 13.10 14.04.1 14.04.2 14.04.3 14.04.4 14.04.5 14.04 14.10 15.04 15.10 16.04 16.10 17.04 17.10 18.04 18.10 19.04 ...]  
+### Use cases for docker sub-command:
+```
+-bash-4.1$ lpmx docker search
+Error: accepts 1 arg(s), received 0
+Usage:
+  lpmx docker search [flags]
+
+Flags:
+  -h, --help   help for search
+```
 > (Note) result contains target name and available tags for this name. If name does not exist in docker hub, then error occurs.  
+  
+![lpmx docker search](figures/lpmx%20docker%20search.png)
 
-> (command) lpmx docker download ubuntu:16.10  
-> (result)   
-> Downloading file with type: application/vnd.docker.image.rootfs.diff.tar.gzip, size: 42786408, destination: /home/test/app/.docker/ubuntu/16.10/image/dca7be20e546564ad2c985dae3c8b0a259454f5637e98b59a3ca6509432ccd01
-> Downloading file with type: application/vnd.docker.image.rootfs.diff.tar.gzip, size: 816, destination: /home/test/app/.docker/ubuntu/16.10/image/40bca54f5968c2bdb0d8516e6c2ca4d8f181326a06ff6efee8b4f5e1a36826b8
-> Downloading file with type: application/vnd.docker.image.rootfs.diff.tar.gzip, size: 515, destination: /home/test/app/.docker/ubuntu/16.10/image/61464f23390e7d30cddfd10a22f27ae6f8f69cc4c1662af2c775f9d657266016
-> Downloading file with type: application/vnd.docker.image.rootfs.diff.tar.gzip, size: 854, destination: /home/test/app/.docker/ubuntu/16.10/image/d99f0bcd5dc8b557254a1a18c6b78866b9bf460ab1bf2c73cc6aca210408dc67
-> Downloading file with type: application/vnd.docker.image.rootfs.diff.tar.gzip, size: 163, destination: /home/test/app/.docker/ubuntu/16.10/image/120db6f90955814bab93a8ca1f19cbcad473fc22833f52f4d29d066135fd10b6
-> INFO[0029] DONE  
+```
+-bash-4.1$ lpmx docker download
+Error: accepts 1 arg(s), received 0
+Usage:
+  lpmx docker download [flags]
 
-> (command) lpmx docker list  
-> (result)   
-> Name  
-> ubuntu:14.04  
-> ubuntu:16.10  
+Flags:
+  -h, --help          help for download
+  -m, --merge         merge all layers(optional)
+  -p, --pass string   optional
+  -u, --user string   optional
+```
+![lpmx docker download](figures/lpmx%20docker%20download.png)
 
-> (command) lpmx docker create ubuntu:16.10  
-> (result) root@ubuntu:/#  
+```
+-bash-4.1$ lpmx list
+list command is the basic command of lpmx, which is used for listing all the containers registered
+
+Usage:
+  lpmx list [flags]
+
+Flags:
+  -h, --help   help for list
+```
+![lpmx docker list](figures/lpmx%20docker%20list.png)
+
+```
+-bash-4.1$ lpmx docker create
+Error: accepts 1 arg(s), received 0
+Usage:
+  lpmx docker create [flags]
+
+Flags:
+  -h, --help            help for create
+  -n, --name string     optional
+  -v, --volume string   optional
+```
 > (Note) lpmx will automatically create and open bash shell.  
 
-> (command) lpmx docker delete ubuntu:16.10  
-> (result) INFO[0000] DONE  
-> (Note) docker image is removed locally  
+![lpmx docker create](figures/lpmx%20docker%20create.png)
 
-**NOTE**: Users can always resume exited containers by 'lpmx resume' command. For the id of the container, users can always use 'lpmx list' command to show info of all registered containers.  
+```
+-bash-4.1$ lpmx docker delete
+Error: accepts 1 arg(s), received 0
+Usage:
+  lpmx docker delete [flags]
 
-### 'lpmx singularity' command is our newly added command targeting support Singularity image (SIF image), by using this command, users can import and create containers based on Singularity images. (Experimental Feature Currently)
+Flags:
+  -h, --help         help for delete
+  -p, --permernant   permernantly delete all layers of the target image(optional)
+```
+> (Note) docker image is removed locally 
+
+```
+-bash-4.1$ lpmx docker commit
+Error: required flag(s) "id", "name", "tag" not set
+Usage:
+  lpmx docker commit [flags]
+
+Flags:
+  -h, --help          help for commit
+  -i, --id string     required
+  -n, --name string   required
+  -t, --tag string    required
+```
+> (Note) lpmx will commit current container and create an image with given name and tag
+
+![lpmx docker commit](figures/lpmx%20commit.png)
+
+```
+-bash-4.1$ lpmx docker package
+Error: accepts 1 arg(s), received 0
+Usage:
+  lpmx docker package [flags]
+
+Flags:
+  -h, --help          help for package
+  -p, --pass string   optional
+  -u, --user string   optional
+```
+> (Note) lpmx will create a package (tar.gz) file containing evrything
+
+![lpmx docker commit](figures/lpmx%20package.png)
+
+```
+-bash-4.1$ lpmx docker add
+Error: accepts 1 arg(s), received 0
+Usage:
+  lpmx docker add [flags]
+
+Flags:
+  -h, --help   help for add
+```
+> (Note) lpmx will import previously packaged tar file, so that you can create container based on newly imported image.
+
+![lpmx docker add](figures/lpmx%20add.png)
+
+```
+-bash-4.1$ lpmx docker load
+Error: accepts 1 arg(s), received 0
+Usage:
+  lpmx docker load [flags]
+
+Flags:
+  -h, --help   help for load
+```
+> (Note) lpmx will import 'docker save' command generated tar file. Note that, this comamand only receives the output of 'docker save' command.
+
+![lpmx docker load](figures/lpmx%20load.png)
+
+```
+-bash-4.1$ lpmx docker fastrun
+Error: accepts 2 arg(s), received 0
+Usage:
+  lpmx docker fastrun [flags]
+
+Flags:
+  -h, --help            help for fastrun
+  -v, --volume string   optional
+```
+> (Note) lpmx will create a container and run the given command inside it, then will remove it after run. Similar to 'docker run --rm -it IMAAGE COMMANDS'
+
+![lpmx fastrun](figures/lpmx%20fastrun.png)
+---
+
+## LPMX Singularity related sub-commands
+### 'lpmx singularity' is a sub-command supports Singularity image (SIF image), by using this command, users can import and create containers based on Singularity images. (Experimental Feature Currently)
 ```
 singularity command is the advanced command of lpmx, which is used for executing singularity related commands
 
@@ -156,7 +263,26 @@ Flags:
 Use "lpmx singularity [command] --help" for more information about a command.
 ```
 
-Similar to 'lpmx docker' command, 'lpmx singularity' command supports loading SIF images, and create containers based on loaded images. Commands listed above have the same options as listed in 'lpx docker' command.
+Similar to 'lpmx docker' command, 'lpmx singularity' command supports loading SIF images, and create containers based on loaded images. Commands listed above have the same options as listed in 'lpmx docker' command.
+
+---
+
+## Other shared comamnds
+### 'lpmx init' command is used for initializing the basic system folder of lpmx, it stores information of containers and other information(Users should call this command before using lpmx)
+
+```
+init command is the basic command of lpmx, which is used for initializing lpmx system
+
+Usage:
+  lpmx init [flags]
+
+Flags:
+  -d, --dependency string   dependency tar ball(optional)
+  -h, --help                help for init
+  -r, --reset               initialize by force(optional)
+```
+* 'lpmx init' supports offline initialization with dependency tar ball, i.e, 'lpmx init -d dependency.tar.gz', initializing lpmx in offline mode. 
+---
 
 ### 'lpmx list' command is used for listing the information of all the registered containers, including containerid, container rpc port(NA for no rpc port)
 ```
@@ -168,7 +294,9 @@ Usage:
 Flags:
   -h, --help   help for list
 ```
+![lpmx list](figures/lpmx%20list.png)
 
+---
 ### 'lpmx resume' command is used for resuming stopped container, you need to use this command with container id argument
 ```
 resume command is the basic command of lpmx, which is used for resuming the registered container via id
@@ -179,7 +307,9 @@ Usage:
 Flags:
   -h, --help   help for resume
 ```
+![lpmx resume](figures/lpmx%20resume.png)
 
+---
 ### 'lpmx destroy' command is used for destroying container, i.e deleting configuration files
 ```
 destroy command is the basic command of lpmx, which is used for destroying the registered container via id
@@ -193,10 +323,12 @@ Flags:
 Example:
   ./lpmx destroy containerid
 ```
+![lpmx destroy](figures/lpmx%20destroy.png)
 
+---
 ### 'lpmx expose' command is used for exposing applications inside containers to host, i.e, users can directly call apps inside containers from host OS. 
 ```
-! To run this command, you should stop current running container.
+To run this command, you should stop current running container.
 expose command is the advanced command of lpmx, which is used for exposing binaries inside containers to host, id is the container id containing the exposed program, name is the customized name given by end-users, path is the full path of program inside the container
 
 Usage:
@@ -208,6 +340,14 @@ Flags:
   -n, --name string   required
   -p, --path string   required
 ```
+![lpmx expose](figures/lpmx%20expose.png)
+
+---
+
+### 'lpmx commit' commits current container to frezze the content. Similar to 'docker commit' command, the content of current container will be fixed and commited.
+
+
+---
 
 ### 'lpmx get' command is used for getting app settings from memcache server, values are set by using 'lpmx set' command.
 ```
@@ -236,56 +376,8 @@ Flags:
   -t, --type string    required('add_map','remove_map')
   -v, --value string   required(value(file1:replace_file1;file2:repalce_file2;))
 ```
+> 'lpmx set' is very important for providing composability feature, an existing/unexisting path can be mapped to any paths from the host or in other containers. 
+> e.g. lpmx set -i CONTAINER_ID -t add_exec -n PATH_IN_CONTAINER -v REPLACED_PATH_ON_THE_HOST
 
-### Compile fakechroot and its dependencies from scratch
-We add many features to the original fakechroot, including fake union file system implementation, dynamically privileges management and more. 
-
-Precompiled fakechroot libraries are listed in this [repository](https://github.com/JasonYangShadow/LPMXSettingRepository). However, we only provide the most compatible version compiled with an older glibc. If you need to compile all dependencies for lpmx for your distro or with specific glibc version. 
-
-Following dependencies should be satisfied:
-1. git
-2. autoconf(some old distros will fail to compile source code because of older autoconf(should be >2.64), in this case, please download newer autoconf source code [HERE](https://ftp.gnu.org/gnu/autoconf/) and compile it locally)
-3. automake
-4. make
-5. gcc
-6. g++
-7. libmemcached-dev(also may need to download source code [HERE](https://launchpad.net/libmemcached/+download) to compile locally)
-8. cmake
-9. libtool
-10. msgpack-c
-11. fakeroot
-12. memcached (for memcached binary program)
-13. libssl-dev (for some Linux distros, e.g debian based)
-
-If you could directly install msgpack-c via your package manager, it will be good and you don't need cmake. For example, for arch linux, one could directly install msgpack-c package from AUR by executing 'yaourt -S msgpack-c'. For other distros, such as ubuntu, you may need to compile msgpack-c from source by following the steps:
-
-```
-git clone https://github.com/msgpack/msgpack-c.git
-cd msgpack-c
-cmake .
-make
-sudo make install
-```
-
-After these steps, you could start compiling fakechroot.
-
-```
-git clone https://github.com/JasonYangShadow/fakechroot
-cd fakechroot
-./autogen.sh
-./configure
-make
-```
-
-Please refer this bash [script](https://github.com/JasonYangShadow/fakechroot/tree/master/shellbuild) for packaging dependencies into one tar ball(.tar.gz).  
-
-**Dependencies required by LPMX are libfakechroot, libfakeroot, faked-sys, libevent, libmemcached, libsasl2, memcached**
-
-### About YAML configuration file
-```
-lpmx receive yml configuration file while creating containers
-
-some configurations can be put in as your requirements:
-
-**NOTE** users may not need to modify configuration files themselves in principle unless they clearly know what they want. Most items in configuration file are set and configurated by LPMX itself, any new value will overrite default one. Therefore, if any errors occur after modification, please empty configuration file and recreate containers.
-```
+check the following gif:
+![samtool](https://user-images.githubusercontent.com/2051711/100324168-301dd600-300a-11eb-9170-5457613b0db4.gif)
