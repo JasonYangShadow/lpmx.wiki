@@ -344,11 +344,6 @@ Flags:
 
 ---
 
-### 'lpmx commit' commits current container to frezze the content. Similar to 'docker commit' command, the content of current container will be fixed and commited.
-
-
----
-
 ### 'lpmx get' command is used for getting app settings from memcache server, values are set by using 'lpmx set' command.
 ```
 get command is the basic command of lpmx, which is used for getting settings from cache server
@@ -361,6 +356,7 @@ Flags:
   -i, --id string     required
   -n, --name string   required
 ```
+> 'lpmx get' is used for getting the value of 'lpmx set' commands.
 
 ### 'lpmx set' command is used for setting environment variables for containers dynamically
 ```
