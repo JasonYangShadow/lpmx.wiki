@@ -1,0 +1,8 @@
+[HOME](https://github.com/JasonYangShadow/lpmx/wiki)  |  [Biocontainer Compatibility Report](https://github.com/JasonYangShadow/lpmx/wiki/Biocontainer-Compatibility-Report)  |  [Package Installation Benchmark](https://github.com/JasonYangShadow/lpmx/wiki/Package-Installation-Benchmark) | [GPGPU Access](https://github.com/JasonYangShadow/lpmx/wiki/GPGPU) | [Containerize Canu Assembler](https://github.com/JasonYangShadow/lpmx/wiki/canu-assembler) | [Composability Feature](https://github.com/JasonYangShadow/lpmx/wiki/composability) | [Developer Notice](https://github.com/JasonYangShadow/lpmx/wiki/developer-notice) | [Incompatible Images](https://github.com/JasonYangShadow/lpmx/wiki/incompatible-images)
+
+
+We are so sorry that currently there still exist many images, which are incompatible with LPMX due to varities of reason.
+As an user, if you find any incompatible images, you can always creating `Bug Issue` at here: https://github.com/JasonYangShadow/lpmx/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc 
+
+In this wiki, I will list some main (popular) Docker images that are not **SUPPORTED or Paritally SUPPORTED** in LPMX.  
+1. bioconda/bioconda-utils-build-env series, which are available at here: https://hub.docker.com/r/bioconda/bioconda-utils-build-env , the reason why they are not supported is that the python is built with LTO(link-time optimization) enabled, where gcc embeds certain variables that should only exist in glibc into the Python 3 binary, which is the root cause of the problem.
